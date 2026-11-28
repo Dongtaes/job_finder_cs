@@ -6,7 +6,7 @@
     },
     "https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Toronto-40-King-St-W-Corp/Salesforce-Data-Cloud-MarTech-Consultant_R00373203": {
       "locations": [],
-      "fetched": "2026-11-24"
+      "fetched": "2026-11-28"
     },
     "https://accenture.wd103.myworkdayjobs.com/en-US/avanadecareers/job/Bologna/Junior-Developer--Categorie-Protette---L68-99-_R00306070-1": {
       "locations": [
@@ -18,10 +18,6 @@
         "Napoli"
       ],
       "fetched": "2026-11-09"
-    },
-    "https://accenture.wd103.myworkdayjobs.com/en-US/avanadecareers/job/Stockholm/Junior-Data-Engineer-Microsoft-Fabric---Azure_R00362624": {
-      "locations": [],
-      "fetched": "2026-11-25"
     },
     "https://acronis.wd502.myworkdayjobs.com/en-US/acronis_careers/job/Brazil---Remote/Software-Support-Specialist-with-Spanish-Portuguese---LATAM_R-101358": {
       "locations": [
@@ -92,6 +88,14 @@
       "locations": [],
       "fetched": "2026-11-27"
     },
+    "https://apply.careers.microsoft.com/careers/job/1970393556955821": {
+      "locations": [
+        "Hyderabad, TS,IN, India",
+        "Bengaluru, KA,IN, India",
+        "Noida, UP,IN, India"
+      ],
+      "fetched": "2026-11-28"
+    },
     "https://apply.workable.com/capgemini-insurance/j/271DC1DC80/": {
       "locations": [
         "Pune, India",
@@ -149,14 +153,6 @@
         "Cyprus"
       ],
       "fetched": "2026-11-08"
-    },
-    "https://apply.workable.com/european-dynamics/j/97BD796FE1/": {
-      "locations": [
-        "Athens, Greece",
-        "Thessaloniki, Greece",
-        "Greece"
-      ],
-      "fetched": "2026-11-27"
     },
     "https://apply.workable.com/european-dynamics/j/D53EAA65D5/": {
       "locations": [
@@ -250,38 +246,27 @@
       ],
       "fetched": "2026-11-23"
     },
-    "https://apply.workable.com/toloka-ai/j/1B33833851/": {
+    "https://apply.workable.com/toloka-ai/j/9586C6492F/": {
       "locations": [
-        "Mexico",
-        "Mexico City, Mexico",
-        "Guadalajara, Mexico",
-        "Monterrey, Mexico",
-        "Puebla, Mexico",
-        "Tijuana, Mexico"
+        "Greece",
+        "Athens, Greece",
+        "Thessaloniki, Greece",
+        "Patras, Greece",
+        "Heraklion, Greece",
+        "Larissa, Greece"
       ],
-      "fetched": "2026-11-26"
+      "fetched": "2026-11-28"
     },
-    "https://apply.workable.com/toloka-ai/j/7501A067E4/": {
+    "https://apply.workable.com/toloka-ai/j/D036458EBF/": {
       "locations": [
-        "Portugal",
-        "Lisbon, Portugal",
-        "Porto, Portugal",
-        "Braga, Portugal",
-        "Coimbra, Portugal",
-        "Funchal, Portugal"
+        "Austria",
+        "Vienna, Austria",
+        "Graz, Austria",
+        "Linz, Austria",
+        "Salzburg, Austria",
+        "Innsbruck, Austria"
       ],
-      "fetched": "2026-11-27"
-    },
-    "https://apply.workable.com/toloka-ai/j/7F78ABDE12/": {
-      "locations": [
-        "Czechia",
-        "Prague, Czechia",
-        "Brno, Czechia",
-        "Ostrava, Czechia",
-        "Plzeň, Czechia",
-        "Liberec, Czechia"
-      ],
-      "fetched": "2026-11-27"
+      "fetched": "2026-11-28"
     },
     "https://apply.workable.com/toloka-ai/j/E88E10A552/": {
       "locations": [
@@ -304,6 +289,17 @@
         "Poznań, Poland"
       ],
       "fetched": "2026-11-27"
+    },
+    "https://apply.workable.com/toloka-ai/j/EDFDA82864/": {
+      "locations": [
+        "Slovakia",
+        "Bratislava, Slovakia",
+        "Košice, Slovakia",
+        "Prešov, Slovakia",
+        "Žilina, Slovakia",
+        "Nitra, Slovakia"
+      ],
+      "fetched": "2026-11-28"
     },
     "https://bitdeer.breezy.hr/p/57f4a6737b1c-sre-monitoring-platform-software-engineer": {
       "locations": [
@@ -346,6 +342,10 @@
       ],
       "fetched": "2026-11-10"
     },
+    "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/Hyderabad-India/Software-Engineer_2025113-1": {
+      "locations": [],
+      "fetched": "2026-11-28"
+    },
     "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/Ottawa-Ontario-Canada/Software-Developer-I--Full-Time----Canada_2028166": {
       "locations": [],
       "fetched": "2026-11-27"
@@ -359,11 +359,11 @@
     },
     "https://dyson.wd3.myworkdayjobs.com/en-US/dyson_careers/job/Singapore---St-James-Power-Station-Headquarters/Robotics-Software-Engineer_JR37744": {
       "locations": [],
-      "fetched": "2026-11-24"
+      "fetched": "2026-11-28"
     },
     "https://dyson.wd3.myworkdayjobs.com/en-US/dyson_careers/job/Singapore---St-James-Power-Station-Headquarters/Robotics-Software-Engineer_JR39076": {
       "locations": [],
-      "fetched": "2026-11-24"
+      "fetched": "2026-11-28"
     },
     "https://edenpeople.wd3.myworkdayjobs.com/en-US/edenred_careers/job/Germany---Kleinostheim/RPG--SQL-Developer-for-Power-i--all-genders-_JR021432": {
       "locations": [],
@@ -422,13 +422,9 @@
     },
     "https://hubinternational.wd1.myworkdayjobs.com/en-US/hubinternational/job/Toronto-ON/Software-Developer_R0039600-1": {
       "locations": [],
-      "fetched": "2026-11-24"
+      "fetched": "2026-11-28"
     },
     "https://intactfc.wd3.myworkdayjobs.com/en-US/intactfc/job/Montral-Quebec-CAN/Security---Data-Analyst-I---Identity-and-Access-Management_R156800": {
-      "locations": [],
-      "fetched": "2026-11-27"
-    },
-    "https://iqvia.wd1.myworkdayjobs.com/en-US/iqvia/job/Bangalore-India/AI-Engineer_R1555457": {
       "locations": [],
       "fetched": "2026-11-27"
     },
@@ -670,10 +666,10 @@
     },
     "https://www.google.com/about/careers/applications/jobs/results/139608513574773446": {
       "locations": [
-        "Tel Aviv, Israel",
-        "Haifa, Israel"
+        "Haifa, Israel",
+        "Tel Aviv, Israel"
       ],
-      "fetched": "2026-10-28"
+      "fetched": "2026-11-28"
     },
     "https://www.google.com/about/careers/applications/jobs/results/93868335938052806": {
       "locations": [
