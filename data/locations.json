@@ -37,8 +37,10 @@
       "fetched": "2026-11-18"
     },
     "https://ag.wd3.myworkdayjobs.com/en-US/airbus/job/Stuttgart-Area/Praktikum--AI-Softwareentwicklung---d-m-w-_JR10460095": {
-      "locations": [],
-      "fetched": "2026-11-25"
+      "locations": [
+        "Backnang, Germany"
+      ],
+      "fetched": "2026-11-29"
     },
     "https://app.dover.io/apply/job/c45bfc56-9c35-4c95-91a2-7b618adb0b19/": {
       "locations": [],
@@ -56,12 +58,16 @@
       "fetched": "2026-11-10"
     },
     "https://bdo.wd3.myworkdayjobs.com/en-US/bdo/job/Toronto---Bay-St/Co-op-or-Intern--Full-Stack-Developer--January-2027-_JR7057": {
-      "locations": [],
-      "fetched": "2026-11-25"
+      "locations": [
+        "Toronto - Bay St",
+        "Ottawa - Kent St",
+        "Oakville"
+      ],
+      "fetched": "2026-11-29"
     },
     "https://bitmovin.com/careers/8916523002?gh_jid=8916523002": {
       "locations": [],
-      "fetched": "2026-11-25"
+      "fetched": "2026-11-29"
     },
     "https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/FELDKIRCHEN-Munich/Intern-Agentic-AI-Workflow-Development---Validation-for-Digital-Design--f-m-d-_R57159": {
       "locations": [
@@ -116,12 +122,6 @@
     "https://criteo.wd3.myworkdayjobs.com/en-US/criteo_career_site/job/Paris/Software-Engineer-Intern---Front-End-or-Fullstack_r16311": {
       "locations": [],
       "fetched": "2026-11-26"
-    },
-    "https://crowe.wd12.myworkdayjobs.com/en-US/external_careers/job/Hyderabad-Telangana-India/MSFT-AI-Business-Solutions-Technical-Intern_R-71046": {
-      "locations": [
-        "Hyderabad, India"
-      ],
-      "fetched": "2026-11-27"
     },
     "https://fticonsulting.wd108.myworkdayjobs.com/en-US/fticonsultingcareers/job/Frankfurt-Germany/Praktikant--m-w-d--Data---AI_JR261104": {
       "locations": [
@@ -293,6 +293,13 @@
       ],
       "fetched": "2026-11-08"
     },
+    "https://jobs.ashbyhq.com/voodoo/517d9ff3-7632-4225-a31e-3f1da873d157": {
+      "locations": [
+        "Paris, France",
+        "Lisboa, Portugal"
+      ],
+      "fetched": "2026-11-29"
+    },
     "https://jobs.ashbyhq.com/voodoo/637d0e52-5ee7-49ec-90e4-9675a1ab6dce": {
       "locations": [
         "Paris, France",
@@ -330,12 +337,14 @@
       "fetched": "2026-11-27"
     },
     "https://michelinhr.wd3.myworkdayjobs.com/en-US/michelin/job/Bangkok-MSG-Headquarters/Internship---Data-analyst_R-2022034762": {
-      "locations": [],
-      "fetched": "2026-11-25"
-    },
-    "https://mmc.wd1.myworkdayjobs.com/en-US/mmc/job/Munich---Mllerstrasse/Praktikant-in-Quantitative-Investments--m-w-d-_R_370852": {
-      "locations": [],
-      "fetched": "2026-11-28"
+      "locations": [
+        "Bangkok MSG Headquarters",
+        "Nongkae STI",
+        "Laem Chabang",
+        "Ban-Khai",
+        "Prapradaeng STP"
+      ],
+      "fetched": "2026-11-29"
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Beijing/AI-Developer-Technology-Engineer-Intern--AI---2027_JR2024002": {
       "locations": [
@@ -474,13 +483,6 @@
         "Switzerland, Zurich"
       ],
       "fetched": "2026-11-07"
-    },
-    "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Taiwan-Taipei/AI-Agent-Development-Engineer--RDSS-Intern-_JR2026971": {
-      "locations": [
-        "Taiwan, Taipei",
-        "Taiwan, Hsinchu"
-      ],
-      "fetched": "2026-11-12"
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Taiwan-Taipei/APAC-Ecommerce-Backend-Intern---2027_JR2027030": {
       "locations": [

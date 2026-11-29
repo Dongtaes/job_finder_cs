@@ -4,6 +4,10 @@
       "locations": [],
       "fetched": "2026-11-27"
     },
+    "https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Toronto-40-King-St-W-Corp/Salesforce-Data-360-Cloud-MarTech-Consultant_R00375066": {
+      "locations": [],
+      "fetched": "2026-11-29"
+    },
     "https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Toronto-40-King-St-W-Corp/Salesforce-Data-Cloud-MarTech-Consultant_R00373203": {
       "locations": [],
       "fetched": "2026-11-28"
@@ -18,6 +22,10 @@
         "Napoli"
       ],
       "fetched": "2026-11-09"
+    },
+    "https://accenture.wd103.myworkdayjobs.com/en-US/avanadecareers/job/Stockholm/Junior-Data-Engineer-Microsoft-Fabric---Azure_R00362624": {
+      "locations": [],
+      "fetched": "2026-11-29"
     },
     "https://acronis.wd502.myworkdayjobs.com/en-US/acronis_careers/job/Brazil---Remote/Software-Support-Specialist-with-Spanish-Portuguese---LATAM_R-101358": {
       "locations": [
@@ -44,6 +52,10 @@
       ],
       "fetched": "2026-11-08"
     },
+    "https://aman.wd103.myworkdayjobs.com/en-US/amangroupexternal/job/Aman-Interiors--London-United-Kingdom/Junior-Product-Developer---Aman-Interiors_JR105931": {
+      "locations": [],
+      "fetched": "2026-11-29"
+    },
     "https://analogdevices.wd1.myworkdayjobs.com/en-US/external/job/Ireland-Limerick/FY27-Software-Engineering-Graduate-Opportunities_R265823": {
       "locations": [
         "Ireland, Limerick",
@@ -53,8 +65,10 @@
       "fetched": "2026-11-10"
     },
     "https://analogdevices.wd1.myworkdayjobs.com/en-US/external/job/Philippines-Cavite-jp/Associate-Engineer--Software-Support-Engineering_R267510": {
-      "locations": [],
-      "fetched": "2026-11-25"
+      "locations": [
+        "Philippines, Cavite (jp)"
+      ],
+      "fetched": "2026-11-29"
     },
     "https://app.dover.io/apply/job/036ca45f-e7a6-4652-915f-0c545a49d3ba/": {
       "locations": [],
@@ -246,60 +260,60 @@
       ],
       "fetched": "2026-11-23"
     },
-    "https://apply.workable.com/toloka-ai/j/9586C6492F/": {
+    "https://apply.workable.com/toloka-ai/j/1B33833851/": {
       "locations": [
-        "Greece",
-        "Athens, Greece",
-        "Thessaloniki, Greece",
-        "Patras, Greece",
-        "Heraklion, Greece",
-        "Larissa, Greece"
+        "Mexico",
+        "Mexico City, Mexico",
+        "Guadalajara, Mexico",
+        "Monterrey, Mexico",
+        "Puebla, Mexico",
+        "Tijuana, Mexico"
       ],
-      "fetched": "2026-11-28"
+      "fetched": "2026-11-29"
     },
-    "https://apply.workable.com/toloka-ai/j/D036458EBF/": {
+    "https://apply.workable.com/toloka-ai/j/3A67E0D860/": {
       "locations": [
-        "Austria",
-        "Vienna, Austria",
-        "Graz, Austria",
-        "Linz, Austria",
-        "Salzburg, Austria",
-        "Innsbruck, Austria"
+        "Belgium",
+        "Brussels, Belgium",
+        "Antwerp, Belgium",
+        "Ghent, Belgium",
+        "Charleroi, Belgium",
+        "Liège, Belgium"
       ],
-      "fetched": "2026-11-28"
+      "fetched": "2026-11-29"
     },
-    "https://apply.workable.com/toloka-ai/j/E88E10A552/": {
+    "https://apply.workable.com/toloka-ai/j/3B0B4DDCC4/": {
       "locations": [
-        "India",
-        "Mumbai, India",
-        "Bengaluru, India",
-        "New Delhi, India",
-        "Hyderabad, India",
-        "Chennai, India"
+        "Frankfurt am Main, Germany",
+        "Germany",
+        "Berlin, Germany",
+        "Hamburg, Germany",
+        "Munich, Germany",
+        "Cologne, Germany"
       ],
-      "fetched": "2026-11-27"
+      "fetched": "2026-11-29"
     },
-    "https://apply.workable.com/toloka-ai/j/E8AA820CE4/": {
+    "https://apply.workable.com/toloka-ai/j/5A162C4D43/": {
       "locations": [
-        "Poland",
-        "Warsaw, Poland",
-        "Kraków, Poland",
-        "Wrocław, Poland",
-        "Łódź, Poland",
-        "Poznań, Poland"
+        "Netherlands",
+        "Amsterdam, Netherlands",
+        "Rotterdam, Netherlands",
+        "The Hague, Netherlands",
+        "Utrecht, Netherlands",
+        "Eindhoven, Netherlands"
       ],
-      "fetched": "2026-11-27"
+      "fetched": "2026-11-29"
     },
-    "https://apply.workable.com/toloka-ai/j/EDFDA82864/": {
+    "https://apply.workable.com/toloka-ai/j/B5F32A5440/": {
       "locations": [
-        "Slovakia",
-        "Bratislava, Slovakia",
-        "Košice, Slovakia",
-        "Prešov, Slovakia",
-        "Žilina, Slovakia",
-        "Nitra, Slovakia"
+        "Pune, India",
+        "Kolkata, India",
+        "Ahmedabad, India",
+        "Jaipur, India",
+        "Noida, India",
+        "Gurugram, India"
       ],
-      "fetched": "2026-11-28"
+      "fetched": "2026-11-29"
     },
     "https://bitdeer.breezy.hr/p/57f4a6737b1c-sre-monitoring-platform-software-engineer": {
       "locations": [
@@ -318,8 +332,10 @@
       "fetched": "2026-11-26"
     },
     "https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/GYEONGGI-DO-Seoul/Software-Engineer-II---Innovus_R56761": {
-      "locations": [],
-      "fetched": "2026-11-25"
+      "locations": [
+        "GYEONGGI-DO (Seoul)"
+      ],
+      "fetched": "2026-11-29"
     },
     "https://careers-bdobelgium.icims.com/jobs/1760/software-%28erp%29-implementation-junior-consultant-%28start-asap%29/job": {
       "locations": [
@@ -334,6 +350,14 @@
         "Sarajevo, BIH"
       ],
       "fetched": "2026-11-24"
+    },
+    "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/351692": {
+      "locations": [],
+      "fetched": "2026-11-29"
+    },
+    "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/351693": {
+      "locations": [],
+      "fetched": "2026-11-29"
     },
     "https://centricsoftware.wd501.myworkdayjobs.com/en-US/centric/job/Toronto-ON/Azure-Cloud-Engineer_JR397": {
       "locations": [
@@ -439,14 +463,6 @@
       ],
       "fetched": "2026-11-19"
     },
-    "https://job-boards.eu.greenhouse.io/imc/jobs/4667814101": {
-      "locations": [
-        "Amsterdam",
-        "Aarhus, Central Denmark Region, Denmark",
-        "Amsterdam, Netherlands"
-      ],
-      "fetched": "2026-11-15"
-    },
     "https://job-boards.greenhouse.io/axon/jobs/8001665003": {
       "locations": [
         "Australia-Remote",
@@ -547,8 +563,12 @@
       "fetched": "2026-11-27"
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/Developer-Technology-Engineer---New-College-Graduate-2027_JR2023566": {
-      "locations": [],
-      "fetched": "2026-11-25"
+      "locations": [
+        "China, Shanghai",
+        "China, Beijing",
+        "China, Shenzhen"
+      ],
+      "fetched": "2026-11-29"
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/NVIDIA-2027-New-College-Graduate--Deep-Learning-and-High-Performance-Computing-Engineering---China_JR2024107": {
       "locations": [
@@ -567,8 +587,12 @@
       "fetched": "2026-11-12"
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Palestine-Rawabi/Software-QA-Engineer--DOCA-Host_JR2029966": {
-      "locations": [],
-      "fetched": "2026-11-25"
+      "locations": [
+        "Palestine, Rawabi",
+        "Palestine, Hebron",
+        "Palestine, Nablus"
+      ],
+      "fetched": "2026-11-29"
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Taiwan-Taipei/PCB-Design-EDA-and-AI-Engineer---New-College-Graduate-2027_JR2027611": {
       "locations": [
