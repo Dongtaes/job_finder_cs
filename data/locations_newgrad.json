@@ -72,7 +72,7 @@
     },
     "https://app.dover.io/apply/job/036ca45f-e7a6-4652-915f-0c545a49d3ba/": {
       "locations": [],
-      "fetched": "2026-11-26"
+      "fetched": "2026-11-30"
     },
     "https://app.dover.io/apply/job/061b3c96-479a-4b09-b323-6f4e3226743f/": {
       "locations": [],
@@ -202,7 +202,7 @@
         "Hong Kong",
         "Shenzhen, China"
       ],
-      "fetched": "2026-10-30"
+      "fetched": "2026-11-30"
     },
     "https://apply.workable.com/moomoo/j/389E02254B/": {
       "locations": [
@@ -260,18 +260,29 @@
       ],
       "fetched": "2026-11-23"
     },
-    "https://apply.workable.com/toloka-ai/j/1B33833851/": {
+    "https://apply.workable.com/toloka-ai/j/162D8640B6/": {
       "locations": [
-        "Mexico",
-        "Mexico City, Mexico",
-        "Guadalajara, Mexico",
-        "Monterrey, Mexico",
-        "Puebla, Mexico",
-        "Tijuana, Mexico"
+        "Germany",
+        "Berlin, Germany",
+        "Hamburg, Germany",
+        "Munich, Germany",
+        "Cologne, Germany",
+        "Frankfurt am Main, Germany"
       ],
-      "fetched": "2026-11-29"
+      "fetched": "2026-11-30"
     },
-    "https://apply.workable.com/toloka-ai/j/3A67E0D860/": {
+    "https://apply.workable.com/toloka-ai/j/1B0CA09B86/": {
+      "locations": [
+        "Portugal",
+        "Lisbon, Portugal",
+        "Porto, Portugal",
+        "Braga, Portugal",
+        "Coimbra, Portugal",
+        "Funchal, Portugal"
+      ],
+      "fetched": "2026-11-30"
+    },
+    "https://apply.workable.com/toloka-ai/j/341782D761/": {
       "locations": [
         "Belgium",
         "Brussels, Belgium",
@@ -280,40 +291,29 @@
         "Charleroi, Belgium",
         "Liège, Belgium"
       ],
-      "fetched": "2026-11-29"
+      "fetched": "2026-11-30"
     },
-    "https://apply.workable.com/toloka-ai/j/3B0B4DDCC4/": {
+    "https://apply.workable.com/toloka-ai/j/3B1A8FDC77/": {
       "locations": [
-        "Frankfurt am Main, Germany",
-        "Germany",
-        "Berlin, Germany",
-        "Hamburg, Germany",
-        "Munich, Germany",
-        "Cologne, Germany"
+        "Denmark",
+        "Copenhagen, Denmark",
+        "Aarhus, Denmark",
+        "Odense, Denmark",
+        "Aalborg, Denmark",
+        "Esbjerg, Denmark"
       ],
-      "fetched": "2026-11-29"
+      "fetched": "2026-11-30"
     },
-    "https://apply.workable.com/toloka-ai/j/5A162C4D43/": {
+    "https://apply.workable.com/toloka-ai/j/4D0A6A3760/": {
       "locations": [
-        "Netherlands",
-        "Amsterdam, Netherlands",
-        "Rotterdam, Netherlands",
-        "The Hague, Netherlands",
-        "Utrecht, Netherlands",
-        "Eindhoven, Netherlands"
+        "Spain",
+        "Madrid, Spain",
+        "Barcelona, Spain",
+        "València, Spain",
+        "Seville, Spain",
+        "Zaragoza, Spain"
       ],
-      "fetched": "2026-11-29"
-    },
-    "https://apply.workable.com/toloka-ai/j/B5F32A5440/": {
-      "locations": [
-        "Pune, India",
-        "Kolkata, India",
-        "Ahmedabad, India",
-        "Jaipur, India",
-        "Noida, India",
-        "Gurugram, India"
-      ],
-      "fetched": "2026-11-29"
+      "fetched": "2026-11-30"
     },
     "https://bitdeer.breezy.hr/p/57f4a6737b1c-sre-monitoring-platform-software-engineer": {
       "locations": [
@@ -329,7 +329,7 @@
     },
     "https://blackrock.wd1.myworkdayjobs.com/en-US/blackrock_professional/job/Mumbai-India/Data-Engineer--Aladdin-Data--Associate_R267160": {
       "locations": [],
-      "fetched": "2026-11-26"
+      "fetched": "2026-11-30"
     },
     "https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/GYEONGGI-DO-Seoul/Software-Engineer-II---Innovus_R56761": {
       "locations": [
@@ -392,15 +392,6 @@
     "https://edenpeople.wd3.myworkdayjobs.com/en-US/edenred_careers/job/Germany---Kleinostheim/RPG--SQL-Developer-for-Power-i--all-genders-_JR021432": {
       "locations": [],
       "fetched": "2026-11-27"
-    },
-    "https://eng.wd3.myworkdayjobs.com/en-US/externalcareers/job/Milano-Sarca/Mulesoft-Developer-Junior_JR105349": {
-      "locations": [
-        "Milano (Sarca)",
-        "Roma  (P.le Agricoltura)",
-        "Napoli  (Centro direz.C1 Torre Saverio)",
-        "Treviolo (Piave)"
-      ],
-      "fetched": "2026-11-02"
     },
     "https://eng.wd3.myworkdayjobs.com/en-US/externalcareers/job/Roma--Ple-Agricoltura/Junior-Agentic-Developer_JR105319": {
       "locations": [
@@ -547,9 +538,9 @@
       ],
       "fetched": "2026-11-05"
     },
-    "https://mmc.wd1.myworkdayjobs.com/en-US/mmc/job/Berlin---Mittelstrasse/XMLNAME-2027-Oliver-Wyman---Data---Analytics-Consulting---Analyst--m-f-d----Berlin_R_366629-1": {
+    "https://mmc.wd1.myworkdayjobs.com/en-US/careers/job/Berlin---Mittelstrasse/XMLNAME-2027-Oliver-Wyman---Data---Analytics-Consulting---Analyst--m-f-d----Berlin_R_366629": {
       "locations": [],
-      "fetched": "2026-11-26"
+      "fetched": "2026-11-30"
     },
     "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Ontario-Remote-Work/Jr-Software-Engineer--AI-Agent-Platform_R66300": {
       "locations": [

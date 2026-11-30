@@ -77,11 +77,11 @@
     },
     "https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/VALBONNE-Sophia/Intern--AI-for-Silicon-Test-Data-Analytics---Failure-Analysis_R56810-1": {
       "locations": [],
-      "fetched": "2026-11-26"
+      "fetched": "2026-11-30"
     },
     "https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/VALBONNE-Sophia/Intern--AI-for-Smarter-ATE-Test-Development---Debug_R56811-1": {
       "locations": [],
-      "fetched": "2026-11-26"
+      "fetched": "2026-11-30"
     },
     "https://cae.wd3.myworkdayjobs.com/en-US/career/job/Montreal-St-Laurent/C-GSS-157-Business-Intelligence-and-Applied-AI-Intern---Sustainable-Procurement_124528": {
       "locations": [],
@@ -117,11 +117,11 @@
     },
     "https://criteo.wd3.myworkdayjobs.com/en-US/criteo_career_site/job/Paris/Machine-Learning-Engineer-Intern_r14933": {
       "locations": [],
-      "fetched": "2026-11-26"
+      "fetched": "2026-11-30"
     },
     "https://criteo.wd3.myworkdayjobs.com/en-US/criteo_career_site/job/Paris/Software-Engineer-Intern---Front-End-or-Fullstack_r16311": {
       "locations": [],
-      "fetched": "2026-11-26"
+      "fetched": "2026-11-30"
     },
     "https://fticonsulting.wd108.myworkdayjobs.com/en-US/fticonsultingcareers/job/Frankfurt-Germany/Praktikant--m-w-d--Data---AI_JR261104": {
       "locations": [
@@ -133,11 +133,8 @@
       "fetched": "2026-11-11"
     },
     "https://heinz.wd1.myworkdayjobs.com/en-US/kraftheinz_careers/job/Nijmegen/Data-Analyst-Intern_R-108038": {
-      "locations": [
-        "Nijmegen",
-        "Amsterdam"
-      ],
-      "fetched": "2026-10-30"
+      "locations": [],
+      "fetched": "2026-11-30"
     },
     "https://heinz.wd1.myworkdayjobs.com/en-US/kraftheinz_careers_ur/job/Nijmegen/Data-Analyst-Intern_R-108038-2": {
       "locations": [
@@ -411,8 +408,10 @@
       "fetched": "2026-11-12"
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/Applied-Deep-Learning-Algorithm-Intern--Autonomous-Driving---2027_JR2027181": {
-      "locations": [],
-      "fetched": "2026-11-26"
+      "locations": [
+        "China, Shanghai, China"
+      ],
+      "fetched": "2026-11-30"
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/Deep-Learning-Compiler-Intern---2027_JR2026262": {
       "locations": [
@@ -422,8 +421,11 @@
       "fetched": "2026-11-12"
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/Deep-Learning-Model-and-System-Optimization-Engineering-Intern---2027_JR2027784": {
-      "locations": [],
-      "fetched": "2026-11-26"
+      "locations": [
+        "China, Shanghai",
+        "China, Beijing"
+      ],
+      "fetched": "2026-11-30"
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/GPU-Computing-Software-Engineering-Intern--Autonomous-Driving---2027_JR2026546": {
       "locations": [
@@ -456,12 +458,17 @@
       "fetched": "2026-11-12"
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/Software-Engineering-Intern--Deep-Learning---2027_JR2027596": {
-      "locations": [],
-      "fetched": "2026-11-26"
+      "locations": [
+        "China, Shanghai",
+        "China, Shenzhen"
+      ],
+      "fetched": "2026-11-30"
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/Software-Engineering-Intern--NCCL---2027_JR2029488": {
-      "locations": [],
-      "fetched": "2026-11-26"
+      "locations": [
+        "China, Shanghai, China"
+      ],
+      "fetched": "2026-11-30"
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shenzhen/AI-Developer-Technology-Engineering-Intern---2027_JR2024818": {
       "locations": [
@@ -520,8 +527,11 @@
       "fetched": "2026-11-08"
     },
     "https://saputo.wd5.myworkdayjobs.com/en-US/saputo_external_careers/job/Georgetown-ON/Intern--Trade-Promotion-Management-Business-and-Data-Analyst_JR68377-1": {
-      "locations": [],
-      "fetched": "2026-11-26"
+      "locations": [
+        "Georgetown, ON",
+        "Mississauga, ON"
+      ],
+      "fetched": "2026-11-30"
     },
     "https://saputo.wd5.myworkdayjobs.com/en-US/saputo_external_careers/job/Saint-Laurent-QC/Stagiaire--Paie-et-Analyse-de-Donnes_JR68309": {
       "locations": [
