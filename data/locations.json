@@ -12,6 +12,10 @@
       "locations": [],
       "fetched": "2026-12-01"
     },
+    "https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Warsaw/Software-Engineer--C----Internship-Program--She-He-They-_R00375758-1": {
+      "locations": [],
+      "fetched": "2026-12-03"
+    },
     "https://accenture.wd103.myworkdayjobs.com/en-US/avanadecareers/job/Assago-Via-del-Mulino-11a/Front-end-Developer-Intern---Sitecore---AI-Academy_R00371676": {
       "locations": [
         "Assago, Via del Mulino 11a",
@@ -74,7 +78,7 @@
     },
     "https://bitmovin.com/careers/8916523002?gh_jid=8916523002": {
       "locations": [],
-      "fetched": "2026-11-29"
+      "fetched": "2026-12-03"
     },
     "https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/FELDKIRCHEN-Munich/Intern-Agentic-AI-Workflow-Development---Validation-for-Digital-Design--f-m-d-_R57159": {
       "locations": [
@@ -92,7 +96,7 @@
     },
     "https://cae.wd3.myworkdayjobs.com/en-US/career/job/Montreal-St-Laurent/C-GSS-157-Business-Intelligence-and-Applied-AI-Intern---Sustainable-Procurement_124528": {
       "locations": [],
-      "fetched": "2026-11-28"
+      "fetched": "2026-12-03"
     },
     "https://cae.wd3.myworkdayjobs.com/en-US/career/job/Montreal-St-Laurent/Stagiaire---Dveloppeur-Full-Stack_123907-1": {
       "locations": [
@@ -167,14 +171,6 @@
     "https://hp.wd5.myworkdayjobs.com/en-US/exteu-ac-careersite/job/Munich-Bavaria-Germany/Werkstudent--m-w-d----AI-in-Vertriebsprozessen-im-Mittelstand_3170785": {
       "locations": [],
       "fetched": "2026-12-01"
-    },
-    "https://job-boards.eu.greenhouse.io/straitsx/jobs/4942133101": {
-      "locations": [
-        "Singapore",
-        "Taiwan",
-        "Taipei, Taiwan"
-      ],
-      "fetched": "2026-11-19"
     },
     "https://job-boards.greenhouse.io/graphcore-early-careers/jobs/8901885002": {
       "locations": [
@@ -331,9 +327,9 @@
       ],
       "fetched": "2026-11-17"
     },
-    "https://kiongroup.wd3.myworkdayjobs.com/en-US/kion_scs/job/Kaunas-Lithuania/Java-Software-Engineer-Intern_JR-0099045": {
+    "https://mercedesbenztechinnovation.wd3.myworkdayjobs.com/en-US/mbti_jobportal/job/Ulm/Praktikant-AI---Data-Engineering--d-m-w-x-_R0006786": {
       "locations": [],
-      "fetched": "2026-12-01"
+      "fetched": "2026-12-03"
     },
     "https://mercedesbenztechinnovation.wd3.myworkdayjobs.com/en-US/mbti_jobportal/job/Ulm/Praktikant-Software-Engineering---AI-Defect-Analysis--m-w-d-x-_R0007055": {
       "locations": [
@@ -408,13 +404,6 @@
       ],
       "fetched": "2026-11-12"
     },
-    "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/AI-Developer-Technology-Intern--Robotics---2027_JR2024054-1": {
-      "locations": [
-        "China, Shanghai",
-        "China, Beijing"
-      ],
-      "fetched": "2026-11-12"
-    },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/Applied-Deep-Learning-Algorithm-Intern--Autonomous-Driving---2027_JR2027181": {
       "locations": [
         "China, Shanghai, China"
@@ -448,14 +437,6 @@
         "China, Beijing"
       ],
       "fetched": "2026-11-12"
-    },
-    "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/Reinforcement-Learning-Intern---2027_JR2029243-1": {
-      "locations": [
-        "China, Shanghai",
-        "China, Beijing",
-        "China, Shenzhen"
-      ],
-      "fetched": "2026-11-09"
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/Software-Engineering-Intern--DLFW-Comms---2027_JR2025701": {
       "locations": [
@@ -499,21 +480,7 @@
       ],
       "fetched": "2026-11-07"
     },
-    "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Taiwan-Taipei/APAC-Ecommerce-Backend-Intern---2027_JR2027030": {
-      "locations": [
-        "Taiwan, Taipei",
-        "Taiwan, Hsinchu"
-      ],
-      "fetched": "2026-11-12"
-    },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Taiwan-Taipei/Silicon-Software-Engineer---System-and-AI--RDSS-Intern-_JR2025538": {
-      "locations": [
-        "Taiwan, Taipei",
-        "Taiwan, Hsinchu"
-      ],
-      "fetched": "2026-11-12"
-    },
-    "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Taiwan-Taipei/Software-CAD-Engineer--VLSI--RDSS-Intern-_JR2026181": {
       "locations": [
         "Taiwan, Taipei",
         "Taiwan, Hsinchu"
@@ -540,13 +507,6 @@
         "Mississauga, ON"
       ],
       "fetched": "2026-11-30"
-    },
-    "https://saputo.wd5.myworkdayjobs.com/en-US/saputo_external_careers/job/Saint-Laurent-QC/Stagiaire--Paie-et-Analyse-de-Donnes_JR68309": {
-      "locations": [
-        "Saint-Laurent, QC",
-        "Montréal, QC"
-      ],
-      "fetched": "2026-11-23"
     },
     "https://www.google.com/about/careers/applications/jobs/results/104551723757904582": {
       "locations": [
@@ -582,13 +542,6 @@
       ],
       "fetched": "2026-11-08"
     },
-    "https://www.google.com/about/careers/applications/jobs/results/135021615204180678": {
-      "locations": [
-        "Taipei, Taiwan",
-        "New Taipei, Banqiao District, New Taipei City, Taiwan"
-      ],
-      "fetched": "2026-11-18"
-    },
     "https://www.google.com/about/careers/applications/jobs/results/88486192428786374": {
       "locations": [
         "Tel Aviv, Israel",
@@ -598,27 +551,34 @@
     },
     "https://www.jumptrading.com/hr/job?gh_jid=8027860": {
       "locations": [],
-      "fetched": "2026-11-28"
+      "fetched": "2026-12-03"
     },
     "https://www.jumptrading.com/hr/job?gh_jid=8027898": {
       "locations": [],
-      "fetched": "2026-11-28"
+      "fetched": "2026-12-03"
     },
     "https://www.jumptrading.com/hr/job?gh_jid=8027900": {
       "locations": [],
-      "fetched": "2026-11-28"
+      "fetched": "2026-12-03"
     },
     "https://www.jumptrading.com/hr/job?gh_jid=8027922": {
       "locations": [],
-      "fetched": "2026-11-28"
+      "fetched": "2026-12-03"
     },
     "https://www.jumptrading.com/hr/job?gh_jid=8027923": {
       "locations": [],
-      "fetched": "2026-11-28"
+      "fetched": "2026-12-03"
     },
     "https://www.jumptrading.com/hr/job?gh_jid=8027938": {
       "locations": [],
-      "fetched": "2026-11-28"
+      "fetched": "2026-12-03"
+    },
+    "https://www.metacareers.com/jobs/1122232790428355": {
+      "locations": [
+        "Zurich, Switzerland",
+        "London, United Kingdom"
+      ],
+      "fetched": "2026-12-03"
     },
     "https://www.metacareers.com/jobs/1139996808441103": {
       "locations": [
