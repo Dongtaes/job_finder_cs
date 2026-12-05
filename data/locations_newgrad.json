@@ -2,7 +2,7 @@
   "locations": {
     "https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Bratislava/Junior-Software-Engineer---Pega-Career-Path_R00299753": {
       "locations": [],
-      "fetched": "2026-12-01"
+      "fetched": "2026-12-05"
     },
     "https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Toronto-40-King-St-W-Corp/Salesforce-Data-360-Cloud-MarTech-Consultant_R00375066": {
       "locations": [],
@@ -42,16 +42,6 @@
       ],
       "fetched": "2026-11-07"
     },
-    "https://airliquidehr.wd3.myworkdayjobs.com/en-US/airliquideexternalcareer/job/1-Powerhouse-HO---Sales---IM-BOS/SFE-Data-Analyst_R10086432": {
-      "locations": [
-        "1 Powerhouse HO - Sales - IM-BOS",
-        "Thailand, Bangkok",
-        "Vietnam, Hoankiem district",
-        "Indonesia, Jakarta",
-        "Philippines, Taguig City"
-      ],
-      "fetched": "2026-11-08"
-    },
     "https://aman.wd103.myworkdayjobs.com/en-US/amangroupexternal/job/Aman-Interiors--London-United-Kingdom/Junior-Product-Developer---Aman-Interiors_JR105931": {
       "locations": [],
       "fetched": "2026-12-03"
@@ -76,27 +66,27 @@
     },
     "https://app.dover.io/apply/job/061b3c96-479a-4b09-b323-6f4e3226743f/": {
       "locations": [],
-      "fetched": "2026-12-01"
+      "fetched": "2026-12-05"
     },
     "https://app.dover.io/apply/job/106f5f19-65f2-4524-955f-75f2405fba48/": {
       "locations": [],
-      "fetched": "2026-12-01"
+      "fetched": "2026-12-05"
     },
     "https://app.dover.io/apply/job/2ffd88dc-b743-4746-8a17-41c62918efb0/": {
       "locations": [],
-      "fetched": "2026-12-01"
+      "fetched": "2026-12-05"
     },
     "https://app.dover.io/apply/job/926aa209-0f66-40de-aff2-677a4040e9ff/": {
       "locations": [],
-      "fetched": "2026-12-01"
+      "fetched": "2026-12-05"
     },
     "https://app.dover.io/apply/job/9491b558-9ba1-47ba-988f-b412f38aeae1/": {
       "locations": [],
-      "fetched": "2026-12-01"
+      "fetched": "2026-12-05"
     },
     "https://app.dover.io/apply/job/e7d57faf-9635-49e3-ac3d-a88e726cb921/": {
       "locations": [],
-      "fetched": "2026-12-01"
+      "fetched": "2026-12-05"
     },
     "https://apply.workable.com/capgemini-insurance/j/271DC1DC80/": {
       "locations": [
@@ -241,60 +231,60 @@
       ],
       "fetched": "2026-11-23"
     },
-    "https://apply.workable.com/toloka-ai/j/539A9C9AEA/": {
+    "https://apply.workable.com/toloka-ai/j/4D29182E0A/": {
       "locations": [
-        "Bulgaria",
-        "Sofia, Bulgaria",
-        "Plovdiv, Bulgaria",
-        "Varna, Bulgaria",
-        "Burgas, Bulgaria",
-        "Ruse, Bulgaria"
+        "Frankfurt am Main, Germany",
+        "Germany",
+        "Berlin, Germany",
+        "Hamburg, Germany",
+        "Munich, Germany",
+        "Cologne, Germany"
       ],
-      "fetched": "2026-12-04"
+      "fetched": "2026-12-05"
     },
-    "https://apply.workable.com/toloka-ai/j/909BA3C662/": {
+    "https://apply.workable.com/toloka-ai/j/96D783DFFC/": {
       "locations": [
-        "India",
-        "Mumbai, India",
-        "Bengaluru, India",
-        "New Delhi, India",
-        "Hyderabad, India",
-        "Chennai, India"
+        "United Kingdom",
+        "London, United Kingdom",
+        "Manchester, United Kingdom",
+        "Birmingham, United Kingdom",
+        "Glasgow, United Kingdom",
+        "Edinburgh, United Kingdom"
       ],
-      "fetched": "2026-12-04"
+      "fetched": "2026-12-05"
     },
-    "https://apply.workable.com/toloka-ai/j/E6E7A5639E/": {
+    "https://apply.workable.com/toloka-ai/j/A6983F877B/": {
       "locations": [
-        "Romania",
-        "Bucharest, Romania",
-        "Cluj-Napoca, Romania",
-        "Timișoara, Romania",
-        "Iași, Romania",
-        "Constanța, Romania"
+        "Belgium",
+        "Brussels, Belgium",
+        "Antwerp, Belgium",
+        "Ghent, Belgium",
+        "Charleroi, Belgium",
+        "Liège, Belgium"
       ],
-      "fetched": "2026-12-04"
+      "fetched": "2026-12-05"
     },
-    "https://apply.workable.com/toloka-ai/j/F3A54EDC42/": {
+    "https://apply.workable.com/toloka-ai/j/A9DB297BEF/": {
       "locations": [
-        "Hungary",
-        "Budapest, Hungary",
-        "Debrecen, Hungary",
-        "Szeged, Hungary",
-        "Miskolc, Hungary",
-        "Pécs, Hungary"
+        "Netherlands",
+        "Amsterdam, Netherlands",
+        "Rotterdam, Netherlands",
+        "The Hague, Netherlands",
+        "Utrecht, Netherlands",
+        "Eindhoven, Netherlands"
       ],
-      "fetched": "2026-12-04"
+      "fetched": "2026-12-05"
     },
-    "https://apply.workable.com/toloka-ai/j/F930BC3EE5/": {
+    "https://apply.workable.com/toloka-ai/j/B38990DC58/": {
       "locations": [
-        "Mexico",
-        "Mexico City, Mexico",
-        "Guadalajara, Mexico",
-        "Monterrey, Mexico",
-        "Puebla, Mexico",
-        "Tijuana, Mexico"
+        "Slovakia",
+        "Bratislava, Slovakia",
+        "Košice, Slovakia",
+        "Prešov, Slovakia",
+        "Žilina, Slovakia",
+        "Nitra, Slovakia"
       ],
-      "fetched": "2026-12-04"
+      "fetched": "2026-12-05"
     },
     "https://bitdeer.breezy.hr/p/57f4a6737b1c-sre-monitoring-platform-software-engineer": {
       "locations": [
@@ -397,18 +387,8 @@
       "fetched": "2026-12-01"
     },
     "https://eng.wd3.myworkdayjobs.com/en-US/externalcareers/job/Roma--Ple-Agricoltura/Junior-Agentic-Developer_JR105319": {
-      "locations": [
-        "Roma  (P.le Agricoltura)",
-        "Milano (Bassi)",
-        "Palermo (Reg. Siciliana)",
-        "Bologna (Marconi)",
-        "Padova (C.so Stati Uniti)",
-        "Genova (Col)",
-        "Bari (La Marchesa)",
-        "Torino (C.so Mortara)",
-        "Napoli  (Centro direz.C1 Torre Saverio)"
-      ],
-      "fetched": "2026-11-04"
+      "locations": [],
+      "fetched": "2026-12-05"
     },
     "https://flaschenpost.wd103.myworkdayjobs.com/en-US/flaschenpost/job/Office-Mnster/Junior-Analyst--m-w-d----Category-Management---AI-Enablement_JR1258": {
       "locations": [
@@ -420,11 +400,11 @@
     },
     "https://gsk.wd5.myworkdayjobs.com/en-US/gskcareers/job/UK--London--New-Oxford-Street/Customer-Experience-and-AI--Multiple-Roles--Industrial-Placement--UK-2027_447044-1": {
       "locations": [],
-      "fetched": "2026-12-01"
+      "fetched": "2026-12-05"
     },
     "https://gsk.wd5.myworkdayjobs.com/en-US/gskcareers/job/UK--London--New-Oxford-Street/Engineer-I--Full-Stack-Engineer_451868-1": {
       "locations": [],
-      "fetched": "2026-12-01"
+      "fetched": "2026-12-05"
     },
     "https://hp.wd5.myworkdayjobs.com/en-US/externalcareersite/job/Sant-Cugat-del-Valles-Barcelona-Spain/GSS-Iberia---Inside-Software-Specialists_3167788-1": {
       "locations": [
@@ -449,18 +429,11 @@
     },
     "https://intactfc.wd3.myworkdayjobs.com/en-US/intactfc/job/Montral-Quebec-CAN/Security---Data-Analyst-I---Identity-and-Access-Management_R156800": {
       "locations": [],
-      "fetched": "2026-12-01"
+      "fetched": "2026-12-05"
     },
     "https://iqvia.wd1.myworkdayjobs.com/en-US/iqvia/job/Mexico-City-Mexico/Proposal-Developer_R1576495": {
       "locations": [],
-      "fetched": "2026-12-01"
-    },
-    "https://job-boards.anz.greenhouse.io/quantium/jobs/4005587201": {
-      "locations": [
-        "Melbourne",
-        "Sydney"
-      ],
-      "fetched": "2026-11-19"
+      "fetched": "2026-12-05"
     },
     "https://job-boards.greenhouse.io/axon/jobs/8001665003": {
       "locations": [
@@ -520,7 +493,7 @@
     },
     "https://jobs.dayforcehcm.com/en-US/caciltd/candidateportal/jobs/3317": {
       "locations": [],
-      "fetched": "2026-12-01"
+      "fetched": "2026-12-05"
     },
     "https://jobs.lever.co/Clearer/0e02e9d3-c9ee-4bdf-bd0d-7410f4319bad": {
       "locations": [
@@ -539,7 +512,7 @@
     },
     "https://jobs.smartrecruiters.com/Playtech/744000162022600-cloud-security-engineer?oga=true": {
       "locations": [],
-      "fetched": "2026-12-01"
+      "fetched": "2026-12-05"
     },
     "https://lifeworks.wd3.myworkdayjobs.com/en-US/external/job/Toronto-Ontario-Canada/System-Analyst_R-22736": {
       "locations": [
@@ -547,6 +520,12 @@
         "Montreal, Quebec, Canada"
       ],
       "fetched": "2026-11-05"
+    },
+    "https://mmc.wd1.myworkdayjobs.com/en-US/careers/job/Berlin---Mittelstrasse/XMLNAME-2027-Oliver-Wyman---Data---Analytics-Consulting---Analyst--m-f-d----Berlin_R_366629": {
+      "locations": [
+        "Berlin - Mittelstrasse, Germany"
+      ],
+      "fetched": "2026-12-05"
     },
     "https://mmc.wd1.myworkdayjobs.com/en-US/mmc/job/Berlin---Mittelstrasse/XMLNAME-2027-Oliver-Wyman---Data---Analytics-Consulting---Analyst--m-f-d----Berlin_R_366629-1": {
       "locations": [],
@@ -561,7 +540,7 @@
     },
     "https://msd.wd5.myworkdayjobs.com/en-US/searchjobs/job/IND---Maharashtra---Pune-Wework/Associate-Specialist-Data-Science_R429379-1": {
       "locations": [],
-      "fetched": "2026-12-01"
+      "fetched": "2026-12-05"
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/Developer-Technology-Engineer---New-College-Graduate-2027_JR2023566": {
       "locations": [
@@ -604,19 +583,19 @@
     },
     "https://nxp.wd3.myworkdayjobs.com/en-US/careers/job/Leuven/ML-Model-Security---Privacy-Architect--m-f-d-_R-10060435": {
       "locations": [],
-      "fetched": "2026-12-01"
+      "fetched": "2026-12-05"
     },
     "https://outpace.in/careers/co/kolkata-mumbai/88.E6D/financial-data-analyst-job-code-172/all/": {
       "locations": [],
-      "fetched": "2026-12-01"
+      "fetched": "2026-12-05"
     },
     "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Machine-Learning-Engineer--Fraud--Crypto---Debit-Card-_R0139149": {
       "locations": [],
-      "fetched": "2026-12-01"
+      "fetched": "2026-12-05"
     },
     "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer--Web_R0138963-1": {
       "locations": [],
-      "fetched": "2026-12-01"
+      "fetched": "2026-12-05"
     },
     "https://prometeia.wd3.myworkdayjobs.com/en-US/prometeia_external_career_portal/job/Milano---Brera/Junior-Cloud-Native-Engineer_JR100158-1": {
       "locations": [
@@ -662,13 +641,17 @@
       ],
       "fetched": "2026-11-24"
     },
+    "https://sunlife.wd3.myworkdayjobs.com/en-US/experienced-jobs/job/Taguig-City-National-Capital-Region-Manila/Software-Quality-Engineer-I_JR00129724": {
+      "locations": [],
+      "fetched": "2026-12-05"
+    },
     "https://td.wd3.myworkdayjobs.com/en-US/td_bank_careers/job/Toronto-Ontario/Associate-Software-Engineer-15_R_1502648": {
       "locations": [],
       "fetched": "2026-12-03"
     },
     "https://tiaa.wd1.myworkdayjobs.com/en-US/search/job/Pune-IND/XMLNAME-509647---Senior-Associate---Controls-Delivery_R251000068-1": {
       "locations": [],
-      "fetched": "2026-12-01"
+      "fetched": "2026-12-05"
     },
     "https://workday.wd5.myworkdayjobs.com/en-US/workday/job/Germany-Berlin/Associate-Applied-AI-Architect--Entry-level-_JR-0112022": {
       "locations": [],
