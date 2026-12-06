@@ -1,13 +1,5 @@
 {
   "locations": {
-    "https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Assago-Via-del-Mulino-11a/Cloud-Transformation-Internship_R00355331": {
-      "locations": [
-        "Assago, Via del Mulino 11a",
-        "Roma",
-        "Torino, Via Nizza 262 int. 57/59"
-      ],
-      "fetched": "2026-11-14"
-    },
     "https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Lodz/Software-Testing-Internship-Program--She-He-They-_R00373931": {
       "locations": [],
       "fetched": "2026-12-05"
@@ -115,21 +107,9 @@
       ],
       "fetched": "2026-11-08"
     },
-    "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/Montreal-Quebec-Canada/Software-Developer-QA-I--Co-op----Canada_2023986": {
-      "locations": [
-        "Montreal, Quebec, Canada",
-        "Kanata, Ontario, Canada",
-        "Ottawa, Ontario, Canada"
-      ],
-      "fetched": "2026-12-04"
-    },
-    "https://clio.wd3.myworkdayjobs.com/en-US/cliocareersite/job/Toronto/Software-Developer--Co-op_REQ-1577": {
-      "locations": [
-        "Toronto",
-        "Vancouver",
-        "Calgary"
-      ],
-      "fetched": "2026-11-10"
+    "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/Kanata-Ontario-Canada/Software-Developer-Embedded-Systems-I--Co-op----Canada_2024111": {
+      "locations": [],
+      "fetched": "2026-12-06"
     },
     "https://criteo.wd3.myworkdayjobs.com/en-US/criteo_career_site/job/Grenoble/Software-Engineer-Intern---Backend-or-Fullstack_r13375": {
       "locations": [
@@ -173,13 +153,6 @@
       "locations": [
         "Nijmegen",
         "Amsterdam"
-      ],
-      "fetched": "2026-12-01"
-    },
-    "https://hp.wd5.myworkdayjobs.com/en-US/externalcareersite/job/Munich-Bavaria-Germany/Werkstudent--m-w-d----AI-in-Vertriebsprozessen-im-Mittelstand_3170785-1": {
-      "locations": [
-        "Munich, Bavaria, Germany",
-        "Boeblingen, Baden-Wurttemberg, Germany"
       ],
       "fetched": "2026-12-01"
     },
@@ -298,20 +271,6 @@
       ],
       "fetched": "2026-11-10"
     },
-    "https://jobs.ashbyhq.com/telus-digital/89730055-fa03-444d-aa05-0058946fa436": {
-      "locations": [
-        "Porto Alegre, Brazil, Brazil",
-        "São Paulo, Brazil"
-      ],
-      "fetched": "2026-11-08"
-    },
-    "https://jobs.ashbyhq.com/telus-digital/98495440-1a32-4c7e-8183-f38beebfd1d0": {
-      "locations": [
-        "Porto Alegre, Brazil, Brazil",
-        "São Paulo, Brazil, Brazil"
-      ],
-      "fetched": "2026-11-08"
-    },
     "https://jobs.ashbyhq.com/voodoo/517d9ff3-7632-4225-a31e-3f1da873d157": {
       "locations": [
         "Paris, France",
@@ -360,6 +319,12 @@
         "China, Shenzhen"
       ],
       "fetched": "2026-11-12"
+    },
+    "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Beijing/Applied-Deep-Learning-Algorithm-Intern---Autonomous-Driving--2027_JR2030779-1": {
+      "locations": [
+        "China, Beijing, China"
+      ],
+      "fetched": "2026-12-06"
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Beijing/Developer-Technology-Engineering-Intern--AI---2027_JR2024258": {
       "locations": [
@@ -423,13 +388,6 @@
         "China, Shenzhen"
       ],
       "fetched": "2026-11-12"
-    },
-    "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/Software-Engineering-Intern--Deep-Learning---2027_JR2027596": {
-      "locations": [
-        "China, Shanghai",
-        "China, Shenzhen"
-      ],
-      "fetched": "2026-11-30"
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/Software-Engineering-Intern--NCCL---2027_JR2029488": {
       "locations": [

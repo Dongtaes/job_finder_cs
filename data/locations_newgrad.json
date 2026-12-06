@@ -1,14 +1,10 @@
 {
   "locations": {
-    "https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Bratislava/Junior-Software-Engineer---Pega-Career-Path_R00299753": {
+    "https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Montreal-5-Place-Ville-Marie-Corp/Program-Developer--with-Epic-experience-Certification_R00373802-1": {
       "locations": [],
-      "fetched": "2026-12-05"
+      "fetched": "2026-12-06"
     },
     "https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Toronto-40-King-St-W-Corp/Salesforce-Data-360-Cloud-MarTech-Consultant_R00375066": {
-      "locations": [],
-      "fetched": "2026-12-03"
-    },
-    "https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Toronto-40-King-St-W-Corp/Salesforce-Data-Cloud-MarTech-Consultant_R00373203": {
       "locations": [],
       "fetched": "2026-12-03"
     },
@@ -231,16 +227,16 @@
       ],
       "fetched": "2026-11-23"
     },
-    "https://apply.workable.com/toloka-ai/j/4D29182E0A/": {
+    "https://apply.workable.com/toloka-ai/j/341782D761/": {
       "locations": [
-        "Frankfurt am Main, Germany",
-        "Germany",
-        "Berlin, Germany",
-        "Hamburg, Germany",
-        "Munich, Germany",
-        "Cologne, Germany"
+        "Belgium",
+        "Brussels, Belgium",
+        "Antwerp, Belgium",
+        "Ghent, Belgium",
+        "Charleroi, Belgium",
+        "Liège, Belgium"
       ],
-      "fetched": "2026-12-05"
+      "fetched": "2026-12-06"
     },
     "https://apply.workable.com/toloka-ai/j/96D783DFFC/": {
       "locations": [
@@ -253,38 +249,38 @@
       ],
       "fetched": "2026-12-05"
     },
-    "https://apply.workable.com/toloka-ai/j/A6983F877B/": {
+    "https://apply.workable.com/toloka-ai/j/C59091564C/": {
       "locations": [
-        "Belgium",
-        "Brussels, Belgium",
-        "Antwerp, Belgium",
-        "Ghent, Belgium",
-        "Charleroi, Belgium",
-        "Liège, Belgium"
+        "Greece",
+        "Athens, Greece",
+        "Thessaloniki, Greece",
+        "Patras, Greece",
+        "Heraklion, Greece",
+        "Larissa, Greece"
       ],
-      "fetched": "2026-12-05"
+      "fetched": "2026-12-06"
     },
-    "https://apply.workable.com/toloka-ai/j/A9DB297BEF/": {
+    "https://apply.workable.com/toloka-ai/j/D1D489E300/": {
       "locations": [
-        "Netherlands",
-        "Amsterdam, Netherlands",
-        "Rotterdam, Netherlands",
-        "The Hague, Netherlands",
-        "Utrecht, Netherlands",
-        "Eindhoven, Netherlands"
+        "Sweden",
+        "Stockholm, Sweden",
+        "Gothenburg, Sweden",
+        "Malmö, Sweden",
+        "Uppsala, Sweden",
+        "Västerås, Sweden"
       ],
-      "fetched": "2026-12-05"
+      "fetched": "2026-12-06"
     },
-    "https://apply.workable.com/toloka-ai/j/B38990DC58/": {
+    "https://apply.workable.com/toloka-ai/j/D72825778C/": {
       "locations": [
-        "Slovakia",
-        "Bratislava, Slovakia",
-        "Košice, Slovakia",
-        "Prešov, Slovakia",
-        "Žilina, Slovakia",
-        "Nitra, Slovakia"
+        "Italy",
+        "Rome, Italy",
+        "Milan, Italy",
+        "Naples, Italy",
+        "Turin, Italy",
+        "Palermo, Italy"
       ],
-      "fetched": "2026-12-05"
+      "fetched": "2026-12-06"
     },
     "https://bitdeer.breezy.hr/p/57f4a6737b1c-sre-monitoring-platform-software-engineer": {
       "locations": [
@@ -359,10 +355,6 @@
       ],
       "fetched": "2026-12-01"
     },
-    "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/Kanata-Ontario-Canada/Software-Developer-Embedded-Systems-I--Full-Time----Canada_2024055": {
-      "locations": [],
-      "fetched": "2026-12-04"
-    },
     "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/Kanata-Ontario-Canada/Software-Developer-Embedded-Systems-II--Full-Time----Canada_2024139": {
       "locations": [],
       "fetched": "2026-12-04"
@@ -386,10 +378,6 @@
       ],
       "fetched": "2026-12-01"
     },
-    "https://eng.wd3.myworkdayjobs.com/en-US/externalcareers/job/Roma--Ple-Agricoltura/Junior-Agentic-Developer_JR105319": {
-      "locations": [],
-      "fetched": "2026-12-05"
-    },
     "https://flaschenpost.wd103.myworkdayjobs.com/en-US/flaschenpost/job/Office-Mnster/Junior-Analyst--m-w-d----Category-Management---AI-Enablement_JR1258": {
       "locations": [
         "Office Münster",
@@ -399,10 +387,6 @@
       "fetched": "2026-11-14"
     },
     "https://gsk.wd5.myworkdayjobs.com/en-US/gskcareers/job/UK--London--New-Oxford-Street/Customer-Experience-and-AI--Multiple-Roles--Industrial-Placement--UK-2027_447044-1": {
-      "locations": [],
-      "fetched": "2026-12-05"
-    },
-    "https://gsk.wd5.myworkdayjobs.com/en-US/gskcareers/job/UK--London--New-Oxford-Street/Engineer-I--Full-Stack-Engineer_451868-1": {
       "locations": [],
       "fetched": "2026-12-05"
     },
@@ -515,17 +499,8 @@
       "fetched": "2026-12-05"
     },
     "https://lifeworks.wd3.myworkdayjobs.com/en-US/external/job/Toronto-Ontario-Canada/System-Analyst_R-22736": {
-      "locations": [
-        "Toronto, Ontario, Canada",
-        "Montreal, Quebec, Canada"
-      ],
-      "fetched": "2026-11-05"
-    },
-    "https://mmc.wd1.myworkdayjobs.com/en-US/careers/job/Berlin---Mittelstrasse/XMLNAME-2027-Oliver-Wyman---Data---Analytics-Consulting---Analyst--m-f-d----Berlin_R_366629": {
-      "locations": [
-        "Berlin - Mittelstrasse, Germany"
-      ],
-      "fetched": "2026-12-05"
+      "locations": [],
+      "fetched": "2026-12-06"
     },
     "https://mmc.wd1.myworkdayjobs.com/en-US/mmc/job/Berlin---Mittelstrasse/XMLNAME-2027-Oliver-Wyman---Data---Analytics-Consulting---Analyst--m-f-d----Berlin_R_366629-1": {
       "locations": [],
@@ -640,14 +615,6 @@
         "CO - BOGOTA CALLE 93B NO 13-91"
       ],
       "fetched": "2026-11-24"
-    },
-    "https://sunlife.wd3.myworkdayjobs.com/en-US/experienced-jobs/job/Taguig-City-National-Capital-Region-Manila/Software-Quality-Engineer-I_JR00129724": {
-      "locations": [],
-      "fetched": "2026-12-05"
-    },
-    "https://td.wd3.myworkdayjobs.com/en-US/td_bank_careers/job/Toronto-Ontario/Associate-Software-Engineer-15_R_1502648": {
-      "locations": [],
-      "fetched": "2026-12-03"
     },
     "https://tiaa.wd1.myworkdayjobs.com/en-US/search/job/Pune-IND/XMLNAME-509647---Senior-Associate---Controls-Delivery_R251000068-1": {
       "locations": [],
