@@ -78,12 +78,6 @@
       "locations": [],
       "fetched": "2026-12-07"
     },
-    "https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/FELDKIRCHEN-Munich/Intern-Agentic-AI-Workflow-Development---Validation-for-Digital-Design--f-m-d-_R57159": {
-      "locations": [
-        "FELDKIRCHEN 01 (MUNICH), Germany"
-      ],
-      "fetched": "2026-11-26"
-    },
     "https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/VALBONNE-Sophia/Intern--AI-for-Silicon-Test-Data-Analytics---Failure-Analysis_R56810-1": {
       "locations": [
         "VALBONNE (Sophia)"
@@ -126,11 +120,11 @@
     },
     "https://criteo.wd3.myworkdayjobs.com/en-US/criteo_career_site/job/Paris/Machine-Learning-Engineer-Intern_r14933": {
       "locations": [],
-      "fetched": "2026-12-04"
+      "fetched": "2026-12-08"
     },
     "https://criteo.wd3.myworkdayjobs.com/en-US/criteo_career_site/job/Paris/Software-Engineer-Intern---Front-End-or-Fullstack_r16311": {
       "locations": [],
-      "fetched": "2026-12-04"
+      "fetched": "2026-12-08"
     },
     "https://fticonsulting.wd108.myworkdayjobs.com/en-US/fticonsultingcareers/job/Frankfurt-Germany/Praktikant--m-w-d--Data---AI_JR261104": {
       "locations": [
@@ -161,10 +155,6 @@
         "Amsterdam"
       ],
       "fetched": "2026-12-01"
-    },
-    "https://hp.wd5.myworkdayjobs.com/en-US/exteu-ac-careersite/job/Munich-Bavaria-Germany/Werkstudent--m-w-d----AI-in-Vertriebsprozessen-im-Mittelstand_3170785": {
-      "locations": [],
-      "fetched": "2026-12-05"
     },
     "https://job-boards.greenhouse.io/graphcore-early-careers/jobs/8901885002": {
       "locations": [
@@ -291,10 +281,6 @@
       ],
       "fetched": "2026-11-28"
     },
-    "https://mercedesbenztechinnovation.wd3.myworkdayjobs.com/en-US/mbti_jobportal/job/Ulm/Praktikant-AI---Data-Engineering--d-m-w-x-_R0006786": {
-      "locations": [],
-      "fetched": "2026-12-07"
-    },
     "https://mercedesbenztechinnovation.wd3.myworkdayjobs.com/en-US/mbti_jobportal/job/Ulm/Praktikant-Software-Engineering---AI-Defect-Analysis--m-w-d-x-_R0007055": {
       "locations": [
         "Ulm, Germany"
@@ -402,12 +388,8 @@
       "fetched": "2026-11-30"
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shenzhen/AI-Developer-Technology-Engineering-Intern---2027_JR2024818": {
-      "locations": [
-        "China, Shenzhen",
-        "China, Shanghai",
-        "China, Beijing"
-      ],
-      "fetched": "2026-11-07"
+      "locations": [],
+      "fetched": "2026-12-08"
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shenzhen/System-Software-Engineer-Intern--Autonomous-Vehicles---2027_JR2028172": {
       "locations": [
@@ -417,10 +399,8 @@
       "fetched": "2026-11-09"
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Switzerland-Zurich/AI-Compiler-Formal-Verification-Intern_JR2027025": {
-      "locations": [
-        "Switzerland, Zurich"
-      ],
-      "fetched": "2026-11-07"
+      "locations": [],
+      "fetched": "2026-12-08"
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Taiwan-Taipei/Silicon-Software-Engineer---System-and-AI--RDSS-Intern-_JR2025538": {
       "locations": [
@@ -435,6 +415,10 @@
         "Vietnam, Ho Chi Minh City"
       ],
       "fetched": "2026-11-08"
+    },
+    "https://nxp.wd3.myworkdayjobs.com/en-US/careers/job/Shanghai-Pudong/Software-Intern---Linux-Yocto_R-10066605-1": {
+      "locations": [],
+      "fetched": "2026-12-08"
     },
     "https://saputo.wd5.myworkdayjobs.com/en-US/saputo_external_careers/job/Georgetown-ON/Intern--Trade-Promotion-Management-Business-and-Data-Analyst_JR68377-1": {
       "locations": [
@@ -528,6 +512,14 @@
         "London, United Kingdom"
       ],
       "fetched": "2026-12-01"
+    },
+    "https://www.tracelink.com/about/culture-and-careers/jobs?gh_jid=5311780007": {
+      "locations": [],
+      "fetched": "2026-12-08"
+    },
+    "https://www.tracelink.com/about/culture-and-careers/jobs?gh_jid=5312945007": {
+      "locations": [],
+      "fetched": "2026-12-08"
     }
   }
 }
