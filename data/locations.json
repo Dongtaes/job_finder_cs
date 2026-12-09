@@ -2,7 +2,7 @@
   "locations": {
     "https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Lodz/Software-Testing-Internship-Program--She-He-They-_R00373931": {
       "locations": [],
-      "fetched": "2026-12-05"
+      "fetched": "2026-12-09"
     },
     "https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Warsaw/Software-Engineer--C----Internship-Program--She-He-They-_R00375758-1": {
       "locations": [
@@ -46,11 +46,11 @@
     },
     "https://app.dover.io/apply/job/c45bfc56-9c35-4c95-91a2-7b618adb0b19/": {
       "locations": [],
-      "fetched": "2026-12-05"
+      "fetched": "2026-12-09"
     },
     "https://app.dover.io/apply/job/f145ed7f-2a7f-4d60-8301-e3aa5be4ebcb/": {
       "locations": [],
-      "fetched": "2026-12-05"
+      "fetched": "2026-12-09"
     },
     "https://apply.careers.microsoft.com/careers/job/1970393557106763": {
       "locations": [
@@ -95,21 +95,15 @@
       "fetched": "2026-12-07"
     },
     "https://cae.wd3.myworkdayjobs.com/en-US/career/job/Montreal-St-Laurent/Stagiaire---Dveloppeur-Full-Stack_123907-1": {
-      "locations": [
-        "Montreal (St. Laurent)"
-      ],
-      "fetched": "2026-11-08"
+      "locations": [],
+      "fetched": "2026-12-09"
     },
     "https://careers-international-realpagepms.icims.com/jobs/14422/intern-%28technical-internship%29-%7c-software%2c-analytics-%26-ai-for-property-management-operations/job": {
       "locations": [
         "Manila, Pasig, Philippines",
         "Cebu City, Philippines"
       ],
-      "fetched": "2026-11-08"
-    },
-    "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/Kanata-Ontario-Canada/Software-Developer-Embedded-Systems-I--Co-op----Canada_2024111": {
-      "locations": [],
-      "fetched": "2026-12-06"
+      "fetched": "2026-12-09"
     },
     "https://criteo.wd3.myworkdayjobs.com/en-US/criteo_career_site/job/Grenoble/Software-Engineer-Intern---Backend-or-Fullstack_r13375": {
       "locations": [
@@ -229,6 +223,26 @@
       ],
       "fetched": "2026-11-09"
     },
+    "https://jobs.ashbyhq.com/mistral.ai/36f5f453-92c1-4f55-ac2a-bcfad5ffe2d2": {
+      "locations": [
+        "Paris, France",
+        "Amsterdam, Netherlands",
+        "Linz, Austria",
+        "Munich, Germany",
+        "London, United Kingdom"
+      ],
+      "fetched": "2026-12-09"
+    },
+    "https://jobs.ashbyhq.com/mistral.ai/f2443351-6105-44fb-8024-f31b9ba60d0b": {
+      "locations": [
+        "Paris, France",
+        "Amsterdam, Netherlands",
+        "Linz, Austria",
+        "Munich, Germany",
+        "London, United Kingdom"
+      ],
+      "fetched": "2026-12-09"
+    },
     "https://jobs.ashbyhq.com/mistral.ai/f7245b49-92a0-4111-bba1-343183de7d97": {
       "locations": [
         "Paris, France",
@@ -280,12 +294,6 @@
         "Lisboa, Portugal"
       ],
       "fetched": "2026-11-28"
-    },
-    "https://mercedesbenztechinnovation.wd3.myworkdayjobs.com/en-US/mbti_jobportal/job/Ulm/Praktikant-Software-Engineering---AI-Defect-Analysis--m-w-d-x-_R0007055": {
-      "locations": [
-        "Ulm, Germany"
-      ],
-      "fetched": "2026-12-01"
     },
     "https://michelinhr.wd3.myworkdayjobs.com/en-US/michelin/job/Bangkok-MSG-Headquarters/Internship---Data-analyst_R-2022034762": {
       "locations": [
@@ -410,15 +418,12 @@
       "fetched": "2026-11-12"
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Vietnam-Hanoi/AI-Research-Intern--TAO-Multi-Modal-Model-Development---2026_JR2021301": {
-      "locations": [
-        "Vietnam, Hanoi",
-        "Vietnam, Ho Chi Minh City"
-      ],
-      "fetched": "2026-11-08"
-    },
-    "https://nxp.wd3.myworkdayjobs.com/en-US/careers/job/Shanghai-Pudong/Software-Intern---Linux-Yocto_R-10066605-1": {
       "locations": [],
-      "fetched": "2026-12-08"
+      "fetched": "2026-12-09"
+    },
+    "https://nxp.wd3.myworkdayjobs.com/en-US/careers/job/Shanghai-Pudong/Software-Intern--Linux-Yocto_R-10066617": {
+      "locations": [],
+      "fetched": "2026-12-09"
     },
     "https://saputo.wd5.myworkdayjobs.com/en-US/saputo_external_careers/job/Georgetown-ON/Intern--Trade-Promotion-Management-Business-and-Data-Analyst_JR68377-1": {
       "locations": [
@@ -429,16 +434,17 @@
     },
     "https://www.google.com/about/careers/applications/jobs/results/104551723757904582": {
       "locations": [
-        "Taipei, Taiwan"
+        "Taipei, Taiwan",
+        "New Taipei, Banqiao District, New Taipei City, Taiwan"
       ],
-      "fetched": "2026-11-08"
+      "fetched": "2026-12-09"
     },
     "https://www.google.com/about/careers/applications/jobs/results/107087730147500742": {
       "locations": [
         "Warsaw, Poland",
         "Kraków, Poland"
       ],
-      "fetched": "2026-11-08"
+      "fetched": "2026-12-09"
     },
     "https://www.google.com/about/careers/applications/jobs/results/109976286780105414": {
       "locations": [
@@ -452,21 +458,20 @@
         "Zürich, Switzerland",
         "Munich, Germany"
       ],
-      "fetched": "2026-11-08"
+      "fetched": "2026-12-09"
     },
     "https://www.google.com/about/careers/applications/jobs/results/112518690523488966": {
       "locations": [
-        "Waterloo, ON, Canada",
-        "Toronto, ON, Canada"
+        "Waterloo, ON, Canada"
       ],
-      "fetched": "2026-11-08"
+      "fetched": "2026-12-09"
     },
     "https://www.google.com/about/careers/applications/jobs/results/88486192428786374": {
       "locations": [
-        "Tel Aviv, Israel",
-        "Haifa, Israel"
+        "Haifa, Israel",
+        "Tel Aviv, Israel"
       ],
-      "fetched": "2026-11-08"
+      "fetched": "2026-12-09"
     },
     "https://www.jumptrading.com/hr/job?gh_jid=8027860": {
       "locations": [],
@@ -514,10 +519,6 @@
       "fetched": "2026-12-01"
     },
     "https://www.tracelink.com/about/culture-and-careers/jobs?gh_jid=5311780007": {
-      "locations": [],
-      "fetched": "2026-12-08"
-    },
-    "https://www.tracelink.com/about/culture-and-careers/jobs?gh_jid=5312945007": {
       "locations": [],
       "fetched": "2026-12-08"
     }
