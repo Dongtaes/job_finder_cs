@@ -1,23 +1,12 @@
 {
   "locations": {
-    "https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Montreal-5-Place-Ville-Marie-Corp/Program-Developer--with-Epic-experience-Certification_R00373802-1": {
+    "https://accenture.wd103.myworkdayjobs.com/en-US/avanadecareers/job/Bologna/Junior-Developer--Categorie-Protette---L68-99-_R00306070-1": {
       "locations": [],
-      "fetched": "2026-12-10"
-    },
-    "https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Toronto-40-King-St-W-Corp/Salesforce-Data-360-Cloud-MarTech-Consultant_R00375066": {
-      "locations": [],
-      "fetched": "2026-12-07"
+      "fetched": "2026-12-11"
     },
     "https://accenture.wd103.myworkdayjobs.com/en-US/avanadecareers/job/Krakow/Junior-Data-Engineer_R00377954": {
       "locations": [],
       "fetched": "2026-12-08"
-    },
-    "https://accenture.wd103.myworkdayjobs.com/en-US/avanadecareers/job/Stockholm/Junior-Data-Engineer-Microsoft-Fabric---Azure_R00362624": {
-      "locations": [
-        "Stockholm",
-        "Gothenburg"
-      ],
-      "fetched": "2026-12-07"
     },
     "https://acronis.wd502.myworkdayjobs.com/en-US/acronis_careers/job/Brazil---Remote/Software-Support-Specialist-with-Spanish-Portuguese---LATAM_R-101358": {
       "locations": [
@@ -36,7 +25,7 @@
     },
     "https://aman.wd103.myworkdayjobs.com/en-US/amangroupexternal/job/Aman-Interiors--London-United-Kingdom/Junior-Product-Developer---Aman-Interiors_JR105931": {
       "locations": [],
-      "fetched": "2026-12-07"
+      "fetched": "2026-12-11"
     },
     "https://analogdevices.wd1.myworkdayjobs.com/en-US/external/job/Ireland-Limerick/FY27-Software-Engineering-Graduate-Opportunities_R265823": {
       "locations": [
@@ -44,7 +33,7 @@
         "Ireland, Cork",
         "Ireland, Dublin"
       ],
-      "fetched": "2026-11-10"
+      "fetched": "2026-12-11"
     },
     "https://analogdevices.wd1.myworkdayjobs.com/en-US/external/job/Philippines-Cavite-jp/Associate-Engineer--Software-Support-Engineering_R267510": {
       "locations": [
@@ -137,12 +126,13 @@
       ],
       "fetched": "2026-11-21"
     },
-    "https://apply.workable.com/helical/j/0564F473EC/": {
+    "https://apply.workable.com/fioneer/j/D9486546E9/": {
       "locations": [
-        "London, United Kingdom",
-        "Luxembourg"
+        "Cape Town, South Africa",
+        "Pretoria, South Africa",
+        "Johannesburg, South Africa"
       ],
-      "fetched": "2026-11-21"
+      "fetched": "2026-12-11"
     },
     "https://apply.workable.com/lucidya/j/8120FF802B/": {
       "locations": [
@@ -215,28 +205,6 @@
       ],
       "fetched": "2026-11-23"
     },
-    "https://apply.workable.com/toloka-ai/j/24D95C40D2/": {
-      "locations": [
-        "Sweden",
-        "Stockholm, Sweden",
-        "Gothenburg, Sweden",
-        "Malmö, Sweden",
-        "Uppsala, Sweden",
-        "Västerås, Sweden"
-      ],
-      "fetched": "2026-12-10"
-    },
-    "https://apply.workable.com/toloka-ai/j/41E51ED00A/": {
-      "locations": [
-        "Romania",
-        "Bucharest, Romania",
-        "Cluj-Napoca, Romania",
-        "Timișoara, Romania",
-        "Iași, Romania",
-        "Constanța, Romania"
-      ],
-      "fetched": "2026-12-10"
-    },
     "https://apply.workable.com/toloka-ai/j/4D1BDFE73B/": {
       "locations": [
         "Belgium",
@@ -269,6 +237,28 @@
         "Larissa, Greece"
       ],
       "fetched": "2026-12-09"
+    },
+    "https://apply.workable.com/toloka-ai/j/E271D91370/": {
+      "locations": [
+        "Netherlands",
+        "Amsterdam, Netherlands",
+        "Rotterdam, Netherlands",
+        "The Hague, Netherlands",
+        "Utrecht, Netherlands",
+        "Eindhoven, Netherlands"
+      ],
+      "fetched": "2026-12-11"
+    },
+    "https://apply.workable.com/toloka-ai/j/E69EE98F31/": {
+      "locations": [
+        "Portugal",
+        "Lisbon, Portugal",
+        "Porto, Portugal",
+        "Braga, Portugal",
+        "Coimbra, Portugal",
+        "Funchal, Portugal"
+      ],
+      "fetched": "2026-12-11"
     },
     "https://aviatrix.com/careers/?gh_jid=4759953005": {
       "locations": [],
@@ -317,16 +307,12 @@
       "locations": [],
       "fetched": "2026-12-10"
     },
-    "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/351693": {
-      "locations": [],
-      "fetched": "2026-12-07"
-    },
     "https://centricsoftware.wd501.myworkdayjobs.com/en-US/centric/job/Toronto-ON/Azure-Cloud-Engineer_JR397": {
       "locations": [
         "Toronto, ON",
         "Montreal, QC"
       ],
-      "fetched": "2026-11-10"
+      "fetched": "2026-12-11"
     },
     "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/Bangalore-India/Cloud-Engineer_2032930-1": {
       "locations": [
@@ -344,15 +330,15 @@
     },
     "https://csgi.wd5.myworkdayjobs.com/en-US/csgcareers/job/Brazil-Remote/Software-Development-Engineer---OpenText-Exstream_32388": {
       "locations": [],
-      "fetched": "2026-12-07"
+      "fetched": "2026-12-11"
     },
     "https://dyson.wd3.myworkdayjobs.com/en-US/dyson_careers/job/Singapore---St-James-Power-Station-Headquarters/Robotics-Software-Engineer_JR37744": {
       "locations": [],
-      "fetched": "2026-12-07"
+      "fetched": "2026-12-11"
     },
     "https://dyson.wd3.myworkdayjobs.com/en-US/dyson_careers/job/Singapore---St-James-Power-Station-Headquarters/Robotics-Software-Engineer_JR39076": {
       "locations": [],
-      "fetched": "2026-12-07"
+      "fetched": "2026-12-11"
     },
     "https://edenpeople.wd3.myworkdayjobs.com/en-US/edenred_careers/job/Germany---Kleinostheim/RPG--SQL-Developer-for-Power-i--all-genders-_JR021432": {
       "locations": [
@@ -361,9 +347,9 @@
       ],
       "fetched": "2026-12-01"
     },
-    "https://gsk.wd5.myworkdayjobs.com/en-US/gskcareers/job/UK--London--New-Oxford-Street/Customer-Experience-and-AI--Multiple-Roles--Industrial-Placement--UK-2027_447044-1": {
+    "https://equiniti.wd3.myworkdayjobs.com/en-US/opportunities/job/Hybrid---Crawley/Senior-Software-Engineer_R16824-1": {
       "locations": [],
-      "fetched": "2026-12-09"
+      "fetched": "2026-12-11"
     },
     "https://hubinternational.wd1.myworkdayjobs.com/en-US/hubinternational/job/Toronto-ON/Software-Developer_R0039600-1": {
       "locations": [
@@ -484,9 +470,15 @@
       "locations": [],
       "fetched": "2026-12-10"
     },
-    "https://mmc.wd1.myworkdayjobs.com/en-US/mmc/job/Berlin---Mittelstrasse/XMLNAME-2027-Oliver-Wyman---Data---Analytics-Consulting---Analyst--m-f-d----Berlin_R_366629-1": {
-      "locations": [],
-      "fetched": "2026-12-10"
+    "https://mmc.wd1.myworkdayjobs.com/en-US/careers/job/Berlin---Mittelstrasse/XMLNAME-2027-Oliver-Wyman---Data---Analytics-Consulting---Analyst--m-f-d----Berlin_R_366629": {
+      "locations": [
+        "Berlin - Mittelstrasse",
+        "Frankfurt - Friedrich",
+        "Munich - Müllerstrasse",
+        "Hamburg - Brandstwiete",
+        "Düsseldorf - Ko Quartier"
+      ],
+      "fetched": "2026-12-11"
     },
     "https://msd.wd5.myworkdayjobs.com/en-US/searchjobs/job/IND---Maharashtra---Pune-Wework/Associate-Specialist-Data-Science_R429379-1": {
       "locations": [
@@ -548,6 +540,13 @@
       ],
       "fetched": "2026-12-09"
     },
+    "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer--Android_R0139456": {
+      "locations": [
+        "Bangalore, Karnataka, India",
+        "Chennai, Tamil Nadu, India"
+      ],
+      "fetched": "2026-12-11"
+    },
     "https://prometeia.wd3.myworkdayjobs.com/en-US/prometeia_external_career_portal/job/Milano---Brera/Junior-Cloud-Native-Engineer_JR100158-1": {
       "locations": [
         "Milano - Brera, Italy"
@@ -570,6 +569,14 @@
         "Baulkham Hills, Sydney"
       ],
       "fetched": "2026-11-22"
+    },
+    "https://rbc.wd3.myworkdayjobs.com/en-US/externalprivatepostingstudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627": {
+      "locations": [],
+      "fetched": "2026-12-11"
+    },
+    "https://sartorius.wd3.myworkdayjobs.com/en-US/sartoriuscareers/job/Guxhagen/Associate-Software-Engineer--x-f-m--_R43441": {
+      "locations": [],
+      "fetched": "2026-12-11"
     },
     "https://simcorp.wd3.myworkdayjobs.com/en-US/simcorp_jobs/job/Pistoia/Sofia-Developer_R-212998": {
       "locations": [

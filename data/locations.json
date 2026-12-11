@@ -64,7 +64,7 @@
         "London, United Kingdom",
         "Luxembourg"
       ],
-      "fetched": "2026-11-10"
+      "fetched": "2026-12-11"
     },
     "https://bdo.wd3.myworkdayjobs.com/en-US/bdo/job/Toronto---Bay-St/Co-op-or-Intern--Full-Stack-Developer--January-2027-_JR7057": {
       "locations": [
@@ -76,7 +76,7 @@
     },
     "https://bitmovin.com/careers/8916523002?gh_jid=8916523002": {
       "locations": [],
-      "fetched": "2026-12-07"
+      "fetched": "2026-12-11"
     },
     "https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/VALBONNE-Sophia/Intern--AI-for-Silicon-Test-Data-Analytics---Failure-Analysis_R56810-1": {
       "locations": [
@@ -89,10 +89,6 @@
         "VALBONNE 02 (SOPHIA), France"
       ],
       "fetched": "2026-12-04"
-    },
-    "https://cae.wd3.myworkdayjobs.com/en-US/career/job/Montreal-St-Laurent/Stagiaire---Dveloppeur-Full-Stack_123907-1": {
-      "locations": [],
-      "fetched": "2026-12-09"
     },
     "https://careers-international-realpagepms.icims.com/jobs/14422/intern-%28technical-internship%29-%7c-software%2c-analytics-%26-ai-for-property-management-operations/job": {
       "locations": [
@@ -287,7 +283,7 @@
         "Iasi Office, Romania",
         "Berlin Office, Germany"
       ],
-      "fetched": "2026-11-10"
+      "fetched": "2026-12-11"
     },
     "https://jobs.ashbyhq.com/voodoo/517d9ff3-7632-4225-a31e-3f1da873d157": {
       "locations": [
@@ -302,6 +298,10 @@
         "Lisboa, Portugal"
       ],
       "fetched": "2026-11-28"
+    },
+    "https://mercedesbenztechinnovation.wd3.myworkdayjobs.com/en-US/mbti_jobportal/job/Stuttgart/Werkstudent-AI-Product-Management---Communication--m-w-d-x-_R0007089": {
+      "locations": [],
+      "fetched": "2026-12-11"
     },
     "https://michelinhr.wd3.myworkdayjobs.com/en-US/michelin/job/Bangkok-MSG-Headquarters/Internship---Data-analyst_R-2022034762": {
       "locations": [
@@ -415,13 +415,6 @@
       "locations": [],
       "fetched": "2026-12-08"
     },
-    "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Taiwan-Taipei/Silicon-Software-Engineer---System-and-AI--RDSS-Intern-_JR2025538": {
-      "locations": [
-        "Taiwan, Taipei",
-        "Taiwan, Hsinchu"
-      ],
-      "fetched": "2026-11-12"
-    },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Vietnam-Hanoi/AI-Research-Intern--TAO-Multi-Modal-Model-Development---2026_JR2021301": {
       "locations": [],
       "fetched": "2026-12-09"
@@ -430,16 +423,16 @@
       "locations": [],
       "fetched": "2026-12-10"
     },
+    "https://nxp.wd3.myworkdayjobs.com/en-US/careers/job/Shanghai-Pudong/Software-Intern--Linux-Yocto_R-10066617": {
+      "locations": [],
+      "fetched": "2026-12-11"
+    },
     "https://saputo.wd5.myworkdayjobs.com/en-US/saputo_external_careers/job/Georgetown-ON/Intern--Trade-Promotion-Management-Business-and-Data-Analyst_JR68377-1": {
       "locations": [
         "Georgetown, ON",
         "Mississauga, ON"
       ],
       "fetched": "2026-11-30"
-    },
-    "https://td.wd3.myworkdayjobs.com/en-US/td_bank_careers/job/TD-Terrace---160-Front-Street-West-Corporate-Toronto-Ontario/AI2-Data-Science-Intern-Co-op--SUMMER-2027-_R_1508772": {
-      "locations": [],
-      "fetched": "2026-12-10"
     },
     "https://www.google.com/about/careers/applications/jobs/results/104551723757904582": {
       "locations": [
@@ -460,7 +453,7 @@
         "Bengaluru, Karnataka, India",
         "Hyderabad, Telangana, India"
       ],
-      "fetched": "2026-11-10"
+      "fetched": "2026-12-11"
     },
     "https://www.google.com/about/careers/applications/jobs/results/111285665542349510": {
       "locations": [
@@ -484,27 +477,27 @@
     },
     "https://www.jumptrading.com/hr/job?gh_jid=8027860": {
       "locations": [],
-      "fetched": "2026-12-07"
+      "fetched": "2026-12-11"
     },
     "https://www.jumptrading.com/hr/job?gh_jid=8027898": {
       "locations": [],
-      "fetched": "2026-12-07"
+      "fetched": "2026-12-11"
     },
     "https://www.jumptrading.com/hr/job?gh_jid=8027900": {
       "locations": [],
-      "fetched": "2026-12-07"
+      "fetched": "2026-12-11"
     },
     "https://www.jumptrading.com/hr/job?gh_jid=8027922": {
       "locations": [],
-      "fetched": "2026-12-07"
+      "fetched": "2026-12-11"
     },
     "https://www.jumptrading.com/hr/job?gh_jid=8027923": {
       "locations": [],
-      "fetched": "2026-12-07"
+      "fetched": "2026-12-11"
     },
     "https://www.jumptrading.com/hr/job?gh_jid=8027938": {
       "locations": [],
-      "fetched": "2026-12-07"
+      "fetched": "2026-12-11"
     },
     "https://www.metacareers.com/jobs/1122232790428355": {
       "locations": [
