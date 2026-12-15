@@ -2,7 +2,7 @@
   "locations": {
     "https://accenture.wd103.myworkdayjobs.com/en-US/avanadecareers/job/Bologna/Junior-Developer--Categorie-Protette---L68-99-_R00306070-1": {
       "locations": [],
-      "fetched": "2026-12-11"
+      "fetched": "2026-12-15"
     },
     "https://accenture.wd103.myworkdayjobs.com/en-US/avanadecareers/job/Krakow/Junior-Data-Engineer_R00377954": {
       "locations": [],
@@ -27,9 +27,13 @@
       ],
       "fetched": "2026-12-08"
     },
+    "https://ag.wd3.myworkdayjobs.com/en-US/airbus/job/Taufkirchen--Ottobrunn/Junior-Solution-Architect---Cloud-Native--IaaS---AI-Infrastructure--m-f-d-_JR10433806-1": {
+      "locations": [],
+      "fetched": "2026-12-15"
+    },
     "https://aman.wd103.myworkdayjobs.com/en-US/amangroupexternal/job/Aman-Interiors--London-United-Kingdom/Junior-Product-Developer---Aman-Interiors_JR105931": {
       "locations": [],
-      "fetched": "2026-12-11"
+      "fetched": "2026-12-15"
     },
     "https://analogdevices.wd1.myworkdayjobs.com/en-US/external/job/Ireland-Limerick/FY27-Software-Engineering-Graduate-Opportunities_R265823": {
       "locations": [
@@ -115,20 +119,19 @@
       ],
       "fetched": "2026-11-19"
     },
-    "https://apply.workable.com/devpro/j/7745313D29/": {
-      "locations": [
-        "Wrocław, Poland",
-        "Sofia, Bulgaria",
-        "Porto, Portugal"
-      ],
-      "fetched": "2026-12-10"
-    },
     "https://apply.workable.com/european-dynamics/j/D53EAA65D5/": {
       "locations": [
         "Athens, Greece",
         "Thessaloniki, Greece"
       ],
       "fetched": "2026-11-21"
+    },
+    "https://apply.workable.com/european-dynamics/j/FB5FEAB4D8/": {
+      "locations": [
+        "Athens, Greece",
+        "Thessaloniki, Greece"
+      ],
+      "fetched": "2026-12-15"
     },
     "https://apply.workable.com/fioneer/j/D9486546E9/": {
       "locations": [
@@ -245,14 +248,6 @@
       ],
       "fetched": "2026-11-24"
     },
-    "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/351692": {
-      "locations": [],
-      "fetched": "2026-12-14"
-    },
-    "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/351693": {
-      "locations": [],
-      "fetched": "2026-12-12"
-    },
     "https://centricsoftware.wd501.myworkdayjobs.com/en-US/centric/job/Toronto-ON/Azure-Cloud-Engineer_JR397": {
       "locations": [
         "Toronto, ON",
@@ -276,15 +271,15 @@
     },
     "https://csgi.wd5.myworkdayjobs.com/en-US/csgcareers/job/Brazil-Remote/Software-Development-Engineer---OpenText-Exstream_32388": {
       "locations": [],
-      "fetched": "2026-12-11"
+      "fetched": "2026-12-15"
     },
     "https://dyson.wd3.myworkdayjobs.com/en-US/dyson_careers/job/Singapore---St-James-Power-Station-Headquarters/Robotics-Software-Engineer_JR37744": {
       "locations": [],
-      "fetched": "2026-12-11"
+      "fetched": "2026-12-15"
     },
     "https://dyson.wd3.myworkdayjobs.com/en-US/dyson_careers/job/Singapore---St-James-Power-Station-Headquarters/Robotics-Software-Engineer_JR39076": {
       "locations": [],
-      "fetched": "2026-12-11"
+      "fetched": "2026-12-15"
     },
     "https://edenpeople.wd3.myworkdayjobs.com/en-US/edenred_careers/job/Germany---Kleinostheim/RPG--SQL-Developer-for-Power-i--all-genders-_JR021432": {
       "locations": [
@@ -295,7 +290,7 @@
     },
     "https://equiniti.wd3.myworkdayjobs.com/en-US/opportunities/job/Hybrid---Crawley/Senior-Software-Engineer_R16824-1": {
       "locations": [],
-      "fetched": "2026-12-11"
+      "fetched": "2026-12-15"
     },
     "https://hubinternational.wd1.myworkdayjobs.com/en-US/hubinternational/job/Toronto-ON/Software-Developer_R0039600-1": {
       "locations": [
@@ -309,14 +304,6 @@
     "https://iqvia.wd1.myworkdayjobs.com/en-US/iqvia/job/Mexico-City-Mexico/Proposal-Developer_R1576495": {
       "locations": [],
       "fetched": "2026-12-14"
-    },
-    "https://iqvia.wd1.myworkdayjobs.com/en-US/iqvia/job/Sofia-Bulgaria/Contracts-Analyst-1_R1546752-1": {
-      "locations": [
-        "Sofia, Bulgaria",
-        "Ljubljana – Dunajska, Slovenia",
-        "Bratislava, Slovakia"
-      ],
-      "fetched": "2026-12-08"
     },
     "https://job-boards.greenhouse.io/axon/jobs/8001665003": {
       "locations": [
@@ -407,12 +394,6 @@
       "locations": [],
       "fetched": "2026-12-14"
     },
-    "https://msd.wd5.myworkdayjobs.com/en-US/searchjobs/job/IND---Maharashtra---Pune-Wework/Associate-Specialist-Data-Science_R429379-1": {
-      "locations": [
-        "IND - Maharashtra - Pune (Wework), India"
-      ],
-      "fetched": "2026-12-09"
-    },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/Developer-Technology-Engineer---New-College-Graduate-2027_JR2023566": {
       "locations": [
         "China, Shanghai",
@@ -428,6 +409,10 @@
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/NVIDIA-2027-New-College-Graduate--Software-Engineering---China_JR2024111": {
       "locations": [],
       "fetched": "2026-12-13"
+    },
+    "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Israel-Raanana/Software-Storage-Developer_JR2030821": {
+      "locations": [],
+      "fetched": "2026-12-15"
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Palestine-Rawabi/Software-QA-Engineer--DOCA-Host_JR2029966": {
       "locations": [
@@ -455,6 +440,14 @@
       ],
       "fetched": "2026-12-09"
     },
+    "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer---Back-End_R0139457-1": {
+      "locations": [],
+      "fetched": "2026-12-15"
+    },
+    "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer---Backend_R0139459": {
+      "locations": [],
+      "fetched": "2026-12-15"
+    },
     "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer--Android_R0139456": {
       "locations": [
         "Bangalore, Karnataka, India",
@@ -462,11 +455,22 @@
       ],
       "fetched": "2026-12-11"
     },
+    "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer--iOS_R0139494-1": {
+      "locations": [
+        "Bangalore, Karnataka, India",
+        "Chennai, Tamil Nadu, India"
+      ],
+      "fetched": "2026-12-15"
+    },
     "https://prometeia.wd3.myworkdayjobs.com/en-US/prometeia_external_career_portal/job/Milano---Brera/Junior-Cloud-Native-Engineer_JR100158-1": {
       "locations": [
         "Milano - Brera, Italy"
       ],
       "fetched": "2026-11-23"
+    },
+    "https://pwc.wd3.myworkdayjobs.com/en-US/global_campus_careers/job/Mexico-AC---Mexico-City-Corporativo-Reforma/Acceleration-Center---Data-Engineer---Associate_750890WD-2": {
+      "locations": [],
+      "fetched": "2026-12-15"
     },
     "https://raisingthevillage.breezy.hr/p/2a602b3650ea01-data-engineer": {
       "locations": [
@@ -481,13 +485,13 @@
       ],
       "fetched": "2026-11-22"
     },
-    "https://rbc.wd3.myworkdayjobs.com/en-US/externalprivatepostingstudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837": {
+    "https://rbc.wd3.myworkdayjobs.com/en-US/rbcearlytalent1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837-2": {
       "locations": [],
-      "fetched": "2026-12-12"
+      "fetched": "2026-12-15"
     },
-    "https://rbc.wd3.myworkdayjobs.com/en-US/externalprivatepostingstudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627": {
+    "https://rbc.wd3.myworkdayjobs.com/en-US/rbcearlytalent1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627-2": {
       "locations": [],
-      "fetched": "2026-12-14"
+      "fetched": "2026-12-15"
     },
     "https://simcorp.wd3.myworkdayjobs.com/en-US/simcorp_jobs/job/Buenos-Aires/Software-Engineer---Risk-Analytics-Quality-Assurance_R-213091-1": {
       "locations": [],
@@ -526,20 +530,20 @@
       ],
       "fetched": "2026-12-09"
     },
-    "https://workday.wd5.myworkdayjobs.com/en-US/workday/job/Germany-Berlin/Associate-Applied-AI-Architect--Entry-level-_JR-0112022": {
-      "locations": [
-        "Germany, Berlin",
-        "Germany, Munich",
-        "Germany, Frankfurt"
-      ],
-      "fetched": "2026-12-08"
-    },
     "https://www.axiomlaw.com/careers/lawyers/available-positions/8901836002?gh_jid=8901836002": {
       "locations": [
         "Singapore - Insourcing",
         "APAC - Singapore - Singapore"
       ],
       "fetched": "2026-11-23"
+    },
+    "https://www.dremio.com/careers/job-postings/?gh_jid=8220105003": {
+      "locations": [
+        "Remote",
+        "Portugal - Remote",
+        "United Kingdom - Remote"
+      ],
+      "fetched": "2026-12-15"
     },
     "https://www.google.com/about/careers/applications/jobs/results/113098495807627974": {
       "locations": [
