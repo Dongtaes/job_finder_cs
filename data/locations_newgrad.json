@@ -6,11 +6,15 @@
     },
     "https://accenture.wd103.myworkdayjobs.com/en-US/avanadecareers/job/Krakow/Junior-Data-Engineer_R00377954": {
       "locations": [],
-      "fetched": "2026-12-12"
+      "fetched": "2026-12-16"
     },
     "https://accenture.wd103.myworkdayjobs.com/en-US/avanadecareers/job/Stockholm/Junior-Data-Engineer-Microsoft-Fabric---Azure_R00362624": {
       "locations": [],
       "fetched": "2026-12-13"
+    },
+    "https://accenture.wd103.myworkdayjobs.com/en-US/avanadecareers/job/Toronto-40-King-St-W-Corp/Data-Engineer--Graduate-Opportunity_R00381289": {
+      "locations": [],
+      "fetched": "2026-12-16"
     },
     "https://acronis.wd502.myworkdayjobs.com/en-US/acronis_careers/job/Brazil---Remote/Software-Support-Specialist-with-Spanish-Portuguese---LATAM_R-101358": {
       "locations": [
@@ -51,7 +55,7 @@
     },
     "https://app.dover.io/apply/job/036ca45f-e7a6-4652-915f-0c545a49d3ba/": {
       "locations": [],
-      "fetched": "2026-12-12"
+      "fetched": "2026-12-16"
     },
     "https://app.dover.io/apply/job/061b3c96-479a-4b09-b323-6f4e3226743f/": {
       "locations": [],
@@ -248,6 +252,10 @@
       ],
       "fetched": "2026-11-24"
     },
+    "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/351692": {
+      "locations": [],
+      "fetched": "2026-12-16"
+    },
     "https://centricsoftware.wd501.myworkdayjobs.com/en-US/centric/job/Toronto-ON/Azure-Cloud-Engineer_JR397": {
       "locations": [
         "Toronto, ON",
@@ -292,6 +300,10 @@
       "locations": [],
       "fetched": "2026-12-15"
     },
+    "https://hp.wd5.myworkdayjobs.com/en-US/exteu-ac-careersite/job/Sant-Cugat-del-Valles-Barcelona-Spain/GSS-Iberia---Inside-Software-Specialists_3167788": {
+      "locations": [],
+      "fetched": "2026-12-16"
+    },
     "https://hubinternational.wd1.myworkdayjobs.com/en-US/hubinternational/job/Toronto-ON/Software-Developer_R0039600-1": {
       "locations": [
         "Toronto, ON",
@@ -304,6 +316,10 @@
     "https://iqvia.wd1.myworkdayjobs.com/en-US/iqvia/job/Mexico-City-Mexico/Proposal-Developer_R1576495": {
       "locations": [],
       "fetched": "2026-12-14"
+    },
+    "https://jj.wd5.myworkdayjobs.com/en-US/jj/job/PENJERLA-Telangana-India/Junior-SAP-Datasphere-Developer_R-116331": {
+      "locations": [],
+      "fetched": "2026-12-16"
     },
     "https://job-boards.greenhouse.io/axon/jobs/8001665003": {
       "locations": [
@@ -368,11 +384,8 @@
       "fetched": "2026-12-08"
     },
     "https://jobs.lever.co/Clearer/0e02e9d3-c9ee-4bdf-bd0d-7410f4319bad": {
-      "locations": [
-        "Ho Chi Minh",
-        "Ha Noi"
-      ],
-      "fetched": "2026-11-15"
+      "locations": [],
+      "fetched": "2026-12-16"
     },
     "https://jobs.lever.co/ion/6f66cbb4-c882-4234-b84e-68baea56e1ea": {
       "locations": [
@@ -390,9 +403,9 @@
       "locations": [],
       "fetched": "2026-12-14"
     },
-    "https://mmc.wd1.myworkdayjobs.com/en-US/careers/job/Berlin---Mittelstrasse/XMLNAME-2027-Oliver-Wyman---Data---Analytics-Consulting---Analyst--m-f-d----Berlin_R_366629": {
+    "https://mmc.wd1.myworkdayjobs.com/en-US/mmc/job/Berlin---Mittelstrasse/XMLNAME-2027-Oliver-Wyman---Data---Analytics-Consulting---Analyst--m-f-d----Berlin_R_366629-1": {
       "locations": [],
-      "fetched": "2026-12-14"
+      "fetched": "2026-12-16"
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/Developer-Technology-Engineer---New-College-Graduate-2027_JR2023566": {
       "locations": [
@@ -410,10 +423,6 @@
       "locations": [],
       "fetched": "2026-12-13"
     },
-    "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Israel-Raanana/Software-Storage-Developer_JR2030821": {
-      "locations": [],
-      "fetched": "2026-12-15"
-    },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Palestine-Rawabi/Software-QA-Engineer--DOCA-Host_JR2029966": {
       "locations": [
         "Palestine, Rawabi",
@@ -423,11 +432,8 @@
       "fetched": "2026-11-29"
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Taiwan-Taipei/PCB-Design-EDA-and-AI-Engineer---New-College-Graduate-2027_JR2027611": {
-      "locations": [
-        "Taiwan, Taipei",
-        "Taiwan, Hsinchu"
-      ],
-      "fetched": "2026-11-15"
+      "locations": [],
+      "fetched": "2026-12-16"
     },
     "https://outpace.in/careers/co/kolkata-mumbai/88.E6D/financial-data-analyst-job-code-172/all/": {
       "locations": [],
@@ -439,14 +445,6 @@
         "Chennai, Tamil Nadu, India"
       ],
       "fetched": "2026-12-09"
-    },
-    "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer---Back-End_R0139457-1": {
-      "locations": [],
-      "fetched": "2026-12-15"
-    },
-    "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer---Backend_R0139459": {
-      "locations": [],
-      "fetched": "2026-12-15"
     },
     "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer--Android_R0139456": {
       "locations": [
@@ -485,13 +483,9 @@
       ],
       "fetched": "2026-11-22"
     },
-    "https://rbc.wd3.myworkdayjobs.com/en-US/rbcearlytalent1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837-2": {
+    "https://sartorius.wd3.myworkdayjobs.com/en-US/sartoriuscareers/job/Guxhagen/Associate-Software-Engineer--x-f-m--_R43441": {
       "locations": [],
-      "fetched": "2026-12-15"
-    },
-    "https://rbc.wd3.myworkdayjobs.com/en-US/rbcearlytalent1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627-2": {
-      "locations": [],
-      "fetched": "2026-12-15"
+      "fetched": "2026-12-16"
     },
     "https://simcorp.wd3.myworkdayjobs.com/en-US/simcorp_jobs/job/Buenos-Aires/Software-Engineer---Risk-Analytics-Quality-Assurance_R-213091-1": {
       "locations": [],
@@ -558,12 +552,6 @@
         "Tel Aviv, Israel"
       ],
       "fetched": "2026-11-28"
-    },
-    "https://www.optiver.com/join-us/jobs/8585609002/?gh_jid=8585609002": {
-      "locations": [
-        "Amsterdam"
-      ],
-      "fetched": "2026-12-09"
     },
     "https://www.tracelink.com/about/culture-and-careers/jobs?gh_jid=5286608007": {
       "locations": [],
