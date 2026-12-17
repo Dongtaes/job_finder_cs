@@ -10,7 +10,7 @@
     },
     "https://accenture.wd103.myworkdayjobs.com/en-US/avanadecareers/job/Stockholm/Junior-Data-Engineer-Microsoft-Fabric---Azure_R00362624": {
       "locations": [],
-      "fetched": "2026-12-13"
+      "fetched": "2026-12-17"
     },
     "https://accenture.wd103.myworkdayjobs.com/en-US/avanadecareers/job/Toronto-40-King-St-W-Corp/Data-Engineer--Graduate-Opportunity_R00381289": {
       "locations": [],
@@ -59,27 +59,27 @@
     },
     "https://app.dover.io/apply/job/061b3c96-479a-4b09-b323-6f4e3226743f/": {
       "locations": [],
-      "fetched": "2026-12-13"
+      "fetched": "2026-12-17"
     },
     "https://app.dover.io/apply/job/106f5f19-65f2-4524-955f-75f2405fba48/": {
       "locations": [],
-      "fetched": "2026-12-13"
+      "fetched": "2026-12-17"
     },
     "https://app.dover.io/apply/job/2ffd88dc-b743-4746-8a17-41c62918efb0/": {
       "locations": [],
-      "fetched": "2026-12-13"
+      "fetched": "2026-12-17"
     },
     "https://app.dover.io/apply/job/926aa209-0f66-40de-aff2-677a4040e9ff/": {
       "locations": [],
-      "fetched": "2026-12-13"
+      "fetched": "2026-12-17"
     },
     "https://app.dover.io/apply/job/9491b558-9ba1-47ba-988f-b412f38aeae1/": {
       "locations": [],
-      "fetched": "2026-12-13"
+      "fetched": "2026-12-17"
     },
     "https://app.dover.io/apply/job/e7d57faf-9635-49e3-ac3d-a88e726cb921/": {
       "locations": [],
-      "fetched": "2026-12-13"
+      "fetched": "2026-12-17"
     },
     "https://apply.workable.com/capgemini-insurance/j/271DC1DC80/": {
       "locations": [
@@ -151,7 +151,7 @@
         "Jeddah, Saudi Arabia",
         "Al Khobar, Saudi Arabia"
       ],
-      "fetched": "2026-11-16"
+      "fetched": "2026-12-17"
     },
     "https://apply.workable.com/moomoo/j/10A30F877D/": {
       "locations": [
@@ -218,7 +218,7 @@
     },
     "https://aviatrix.com/careers/?gh_jid=4759953005": {
       "locations": [],
-      "fetched": "2026-12-13"
+      "fetched": "2026-12-17"
     },
     "https://bitdeer.breezy.hr/p/57f4a6737b1c-sre-monitoring-platform-software-engineer": {
       "locations": [
@@ -251,10 +251,6 @@
         "Sarajevo, BIH"
       ],
       "fetched": "2026-11-24"
-    },
-    "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/351692": {
-      "locations": [],
-      "fetched": "2026-12-16"
     },
     "https://centricsoftware.wd501.myworkdayjobs.com/en-US/centric/job/Toronto-ON/Azure-Cloud-Engineer_JR397": {
       "locations": [
@@ -300,9 +296,23 @@
       "locations": [],
       "fetched": "2026-12-15"
     },
-    "https://hp.wd5.myworkdayjobs.com/en-US/exteu-ac-careersite/job/Sant-Cugat-del-Valles-Barcelona-Spain/GSS-Iberia---Inside-Software-Specialists_3167788": {
+    "https://hp.wd5.myworkdayjobs.com/en-US/externalcareersite/job/Sant-Cugat-del-Valles-Barcelona-Spain/GSS-Iberia---Inside-Software-Specialists_3167788-1": {
       "locations": [],
-      "fetched": "2026-12-16"
+      "fetched": "2026-12-17"
+    },
+    "https://hpe.wd5.myworkdayjobs.com/en-US/acjobsite/job/Bengaluru-Karntaka-India/Software-Network-Engineer---TAC-Support_1211898": {
+      "locations": [
+        "Bengaluru, KarnÄtaka, India, India"
+      ],
+      "fetched": "2026-12-17"
+    },
+    "https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Bengaluru-Karntaka-India/Software-Network-Engineer---TAC-Support_1211898-2": {
+      "locations": [],
+      "fetched": "2026-12-17"
+    },
+    "https://hpe.wd5.myworkdayjobs.com/en-US/wfmathpe/job/Bengaluru-Karntaka-India/Software-Network-Engineer---TAC-Support_1211898-1": {
+      "locations": [],
+      "fetched": "2026-12-17"
     },
     "https://hubinternational.wd1.myworkdayjobs.com/en-US/hubinternational/job/Toronto-ON/Software-Developer_R0039600-1": {
       "locations": [
@@ -320,6 +330,17 @@
     "https://jj.wd5.myworkdayjobs.com/en-US/jj/job/PENJERLA-Telangana-India/Junior-SAP-Datasphere-Developer_R-116331": {
       "locations": [],
       "fetched": "2026-12-16"
+    },
+    "https://job-boards.greenhouse.io/artefactlinkedin/jobs/8988184002": {
+      "locations": [
+        "Berlin",
+        "Hamburg",
+        "Munich",
+        "Berlin, Berlin, Germany",
+        "Hamburg, Hamburg, Germany",
+        "München, Bavaria, Germany"
+      ],
+      "fetched": "2026-12-17"
     },
     "https://job-boards.greenhouse.io/axon/jobs/8001665003": {
       "locations": [
@@ -383,10 +404,6 @@
       ],
       "fetched": "2026-12-08"
     },
-    "https://jobs.lever.co/Clearer/0e02e9d3-c9ee-4bdf-bd0d-7410f4319bad": {
-      "locations": [],
-      "fetched": "2026-12-16"
-    },
     "https://jobs.lever.co/ion/6f66cbb4-c882-4234-b84e-68baea56e1ea": {
       "locations": [
         "Noida",
@@ -397,15 +414,15 @@
     },
     "https://jobs.smartrecruiters.com/Playtech/744000162022600-cloud-security-engineer?oga=true": {
       "locations": [],
-      "fetched": "2026-12-13"
+      "fetched": "2026-12-17"
     },
     "https://lifeworks.wd3.myworkdayjobs.com/en-US/external/job/Toronto-Ontario-Canada/System-Analyst_R-22736": {
       "locations": [],
       "fetched": "2026-12-14"
     },
-    "https://mmc.wd1.myworkdayjobs.com/en-US/mmc/job/Berlin---Mittelstrasse/XMLNAME-2027-Oliver-Wyman---Data---Analytics-Consulting---Analyst--m-f-d----Berlin_R_366629-1": {
+    "https://mmc.wd1.myworkdayjobs.com/en-US/careers/job/Berlin---Mittelstrasse/XMLNAME-2027-Oliver-Wyman---Data---Analytics-Consulting---Analyst--m-f-d----Berlin_R_366629": {
       "locations": [],
-      "fetched": "2026-12-16"
+      "fetched": "2026-12-17"
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/Developer-Technology-Engineer---New-College-Graduate-2027_JR2023566": {
       "locations": [
@@ -417,11 +434,11 @@
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/NVIDIA-2027-New-College-Graduate--Deep-Learning-and-High-Performance-Computing-Engineering---China_JR2024107": {
       "locations": [],
-      "fetched": "2026-12-13"
+      "fetched": "2026-12-17"
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/NVIDIA-2027-New-College-Graduate--Software-Engineering---China_JR2024111": {
       "locations": [],
-      "fetched": "2026-12-13"
+      "fetched": "2026-12-17"
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Palestine-Rawabi/Software-QA-Engineer--DOCA-Host_JR2029966": {
       "locations": [
@@ -437,7 +454,7 @@
     },
     "https://outpace.in/careers/co/kolkata-mumbai/88.E6D/financial-data-analyst-job-code-172/all/": {
       "locations": [],
-      "fetched": "2026-12-13"
+      "fetched": "2026-12-17"
     },
     "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Machine-Learning-Engineer--Fraud--Crypto---Debit-Card-_R0139149": {
       "locations": [
@@ -483,21 +500,21 @@
       ],
       "fetched": "2026-11-22"
     },
+    "https://rbc.wd3.myworkdayjobs.com/en-US/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627-1": {
+      "locations": [],
+      "fetched": "2026-12-17"
+    },
     "https://sartorius.wd3.myworkdayjobs.com/en-US/sartoriuscareers/job/Guxhagen/Associate-Software-Engineer--x-f-m--_R43441": {
       "locations": [],
       "fetched": "2026-12-16"
     },
     "https://simcorp.wd3.myworkdayjobs.com/en-US/simcorp_jobs/job/Buenos-Aires/Software-Engineer---Risk-Analytics-Quality-Assurance_R-213091-1": {
       "locations": [],
-      "fetched": "2026-12-13"
+      "fetched": "2026-12-17"
     },
     "https://simcorp.wd3.myworkdayjobs.com/en-US/simcorp_jobs/job/Pistoia/Sofia-Developer_R-212998": {
       "locations": [],
-      "fetched": "2026-12-13"
-    },
-    "https://simcorp.wd3.myworkdayjobs.com/en-US/simcorp_private/job/Buenos-Aires/Software-Engineer---Risk-Analytics-Quality-Assurance_R-213091": {
-      "locations": [],
-      "fetched": "2026-12-13"
+      "fetched": "2026-12-17"
     },
     "https://spgi.wd5.myworkdayjobs.com/en-US/spgi_careers/job/Mexico-City-MX/Gen-AI-Engineer_332947-1": {
       "locations": [
@@ -516,6 +533,10 @@
         "CO - BOGOTA CALLE 93B NO 13-91"
       ],
       "fetched": "2026-11-24"
+    },
+    "https://statestreet.wd1.myworkdayjobs.com/en-US/global/job/Gdansk-Poland/Junior-Software-Engineer---SA_R-799312-1": {
+      "locations": [],
+      "fetched": "2026-12-17"
     },
     "https://tiaa.wd1.myworkdayjobs.com/en-US/search/job/Pune-IND/XMLNAME-509647---Senior-Associate---Controls-Delivery_R251000068-1": {
       "locations": [
@@ -555,7 +576,7 @@
     },
     "https://www.tracelink.com/about/culture-and-careers/jobs?gh_jid=5286608007": {
       "locations": [],
-      "fetched": "2026-12-13"
+      "fetched": "2026-12-17"
     }
   }
 }
