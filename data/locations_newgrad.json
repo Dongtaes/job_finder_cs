@@ -1,8 +1,8 @@
 {
   "locations": {
-    "https://accenture.wd103.myworkdayjobs.com/en-US/avanadecareers/job/Bologna/Junior-Developer--Categorie-Protette---L68-99-_R00306070-1": {
+    "https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/Xinhui-Guangdong-China/AI-Application-Engineer_JR00055965": {
       "locations": [],
-      "fetched": "2026-12-15"
+      "fetched": "2026-12-18"
     },
     "https://accenture.wd103.myworkdayjobs.com/en-US/avanadecareers/job/Krakow/Junior-Data-Engineer_R00377954": {
       "locations": [],
@@ -11,10 +11,6 @@
     "https://accenture.wd103.myworkdayjobs.com/en-US/avanadecareers/job/Stockholm/Junior-Data-Engineer-Microsoft-Fabric---Azure_R00362624": {
       "locations": [],
       "fetched": "2026-12-17"
-    },
-    "https://accenture.wd103.myworkdayjobs.com/en-US/avanadecareers/job/Toronto-40-King-St-W-Corp/Data-Engineer--Graduate-Opportunity_R00381289": {
-      "locations": [],
-      "fetched": "2026-12-16"
     },
     "https://acronis.wd502.myworkdayjobs.com/en-US/acronis_careers/job/Brazil---Remote/Software-Support-Specialist-with-Spanish-Portuguese---LATAM_R-101358": {
       "locations": [
@@ -137,14 +133,6 @@
       ],
       "fetched": "2026-12-15"
     },
-    "https://apply.workable.com/fioneer/j/D9486546E9/": {
-      "locations": [
-        "Cape Town, South Africa",
-        "Pretoria, South Africa",
-        "Johannesburg, South Africa"
-      ],
-      "fetched": "2026-12-11"
-    },
     "https://apply.workable.com/lucidya/j/8120FF802B/": {
       "locations": [
         "Riyadh, Saudi Arabia",
@@ -200,7 +188,7 @@
         "Hong Kong",
         "Shenzhen, China"
       ],
-      "fetched": "2026-11-17"
+      "fetched": "2026-12-18"
     },
     "https://apply.workable.com/moomoo/j/AFC271F7AE/": {
       "locations": [
@@ -251,6 +239,10 @@
         "Sarajevo, BIH"
       ],
       "fetched": "2026-11-24"
+    },
+    "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/351693": {
+      "locations": [],
+      "fetched": "2026-12-18"
     },
     "https://centricsoftware.wd501.myworkdayjobs.com/en-US/centric/job/Toronto-ON/Azure-Cloud-Engineer_JR397": {
       "locations": [
@@ -325,7 +317,7 @@
     },
     "https://iqvia.wd1.myworkdayjobs.com/en-US/iqvia/job/Mexico-City-Mexico/Proposal-Developer_R1576495": {
       "locations": [],
-      "fetched": "2026-12-14"
+      "fetched": "2026-12-18"
     },
     "https://jj.wd5.myworkdayjobs.com/en-US/jj/job/PENJERLA-Telangana-India/Junior-SAP-Datasphere-Developer_R-116331": {
       "locations": [],
@@ -373,6 +365,16 @@
       ],
       "fetched": "2026-12-04"
     },
+    "https://jobs.ashbyhq.com/cow-dao/c4e8320d-9032-4777-84d5-95abc29f8ad8": {
+      "locations": [
+        "Remote, Germany",
+        "United Kingdom",
+        "Italy",
+        "Germany",
+        "Portugal"
+      ],
+      "fetched": "2026-12-18"
+    },
     "https://jobs.ashbyhq.com/hirehangar/3c708fbc-3ef1-437f-b45b-7277ed2e3adf": {
       "locations": [
         "Panama",
@@ -418,11 +420,11 @@
     },
     "https://lifeworks.wd3.myworkdayjobs.com/en-US/external/job/Toronto-Ontario-Canada/System-Analyst_R-22736": {
       "locations": [],
-      "fetched": "2026-12-14"
+      "fetched": "2026-12-18"
     },
-    "https://mmc.wd1.myworkdayjobs.com/en-US/careers/job/Berlin---Mittelstrasse/XMLNAME-2027-Oliver-Wyman---Data---Analytics-Consulting---Analyst--m-f-d----Berlin_R_366629": {
+    "https://mmc.wd1.myworkdayjobs.com/en-US/mmc/job/Berlin---Mittelstrasse/XMLNAME-2027-Oliver-Wyman---Data---Analytics-Consulting---Analyst--m-f-d----Berlin_R_366629-1": {
       "locations": [],
-      "fetched": "2026-12-17"
+      "fetched": "2026-12-18"
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/Developer-Technology-Engineer---New-College-Graduate-2027_JR2023566": {
       "locations": [
@@ -477,6 +479,17 @@
       ],
       "fetched": "2026-12-15"
     },
+    "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer--iOS_R0139495": {
+      "locations": [],
+      "fetched": "2026-12-18"
+    },
+    "https://portal.careers.hsbc.com/careers/job/563774612694307": {
+      "locations": [
+        "Bengaluru, KA,IN, India",
+        "Kolkata, WB,IN, India"
+      ],
+      "fetched": "2026-12-18"
+    },
     "https://prometeia.wd3.myworkdayjobs.com/en-US/prometeia_external_career_portal/job/Milano---Brera/Junior-Cloud-Native-Engineer_JR100158-1": {
       "locations": [
         "Milano - Brera, Italy"
@@ -499,10 +512,6 @@
         "Baulkham Hills, Sydney"
       ],
       "fetched": "2026-11-22"
-    },
-    "https://rbc.wd3.myworkdayjobs.com/en-US/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627-1": {
-      "locations": [],
-      "fetched": "2026-12-17"
     },
     "https://sartorius.wd3.myworkdayjobs.com/en-US/sartoriuscareers/job/Guxhagen/Associate-Software-Engineer--x-f-m--_R43441": {
       "locations": [],

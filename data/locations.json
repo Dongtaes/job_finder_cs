@@ -202,6 +202,14 @@
       ],
       "fetched": "2026-12-10"
     },
+    "https://jobs.ashbyhq.com/exponential/8e3653a1-c168-4926-ac21-9f2c6e2d7074": {
+      "locations": [
+        "Tübingen, Germany",
+        "London, United Kingdom",
+        "Zurich, Switzerland"
+      ],
+      "fetched": "2026-12-18"
+    },
     "https://jobs.ashbyhq.com/mistral.ai/36f5f453-92c1-4f55-ac2a-bcfad5ffe2d2": {
       "locations": [
         "Paris, France",
@@ -352,7 +360,7 @@
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shenzhen/System-Software-Engineer-Intern--Autonomous-Vehicles---2027_JR2028172": {
       "locations": [],
-      "fetched": "2026-12-14"
+      "fetched": "2026-12-18"
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Switzerland-Zurich/AI-Compiler-Formal-Verification-Intern_JR2027025": {
       "locations": [],
