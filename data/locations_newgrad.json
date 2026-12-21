@@ -17,8 +17,10 @@
       "fetched": "2026-12-20"
     },
     "https://accenture.wd103.myworkdayjobs.com/en-US/avanadecareers/job/Stockholm/Junior-Data-Engineer-Microsoft-Fabric---Azure_R00362624": {
-      "locations": [],
-      "fetched": "2026-12-17"
+      "locations": [
+        "Stockholm, Alstromergatan 12, Sweden"
+      ],
+      "fetched": "2026-12-21"
     },
     "https://acronis.wd502.myworkdayjobs.com/en-US/acronis_careers/job/Brazil---Remote/Software-Support-Specialist-with-Spanish-Portuguese---LATAM_R-101358": {
       "locations": [
@@ -63,27 +65,27 @@
     },
     "https://app.dover.io/apply/job/061b3c96-479a-4b09-b323-6f4e3226743f/": {
       "locations": [],
-      "fetched": "2026-12-17"
+      "fetched": "2026-12-21"
     },
     "https://app.dover.io/apply/job/106f5f19-65f2-4524-955f-75f2405fba48/": {
       "locations": [],
-      "fetched": "2026-12-17"
+      "fetched": "2026-12-21"
     },
     "https://app.dover.io/apply/job/2ffd88dc-b743-4746-8a17-41c62918efb0/": {
       "locations": [],
-      "fetched": "2026-12-17"
+      "fetched": "2026-12-21"
     },
     "https://app.dover.io/apply/job/926aa209-0f66-40de-aff2-677a4040e9ff/": {
       "locations": [],
-      "fetched": "2026-12-17"
+      "fetched": "2026-12-21"
     },
     "https://app.dover.io/apply/job/9491b558-9ba1-47ba-988f-b412f38aeae1/": {
       "locations": [],
-      "fetched": "2026-12-17"
+      "fetched": "2026-12-21"
     },
     "https://app.dover.io/apply/job/e7d57faf-9635-49e3-ac3d-a88e726cb921/": {
       "locations": [],
-      "fetched": "2026-12-17"
+      "fetched": "2026-12-21"
     },
     "https://apply.workable.com/capgemini-insurance/j/271DC1DC80/": {
       "locations": [
@@ -168,7 +170,7 @@
         "Hong Kong",
         "Shenzhen, China"
       ],
-      "fetched": "2026-11-20"
+      "fetched": "2026-12-21"
     },
     "https://apply.workable.com/moomoo/j/5840F6A350/": {
       "locations": [
@@ -258,7 +260,7 @@
     },
     "https://aviatrix.com/careers/?gh_jid=4759953005": {
       "locations": [],
-      "fetched": "2026-12-17"
+      "fetched": "2026-12-21"
     },
     "https://bitdeer.breezy.hr/p/57f4a6737b1c-sre-monitoring-platform-software-engineer": {
       "locations": [
@@ -292,9 +294,9 @@
       ],
       "fetched": "2026-11-24"
     },
-    "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/351693": {
+    "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/351692": {
       "locations": [],
-      "fetched": "2026-12-20"
+      "fetched": "2026-12-21"
     },
     "https://centricsoftware.wd501.myworkdayjobs.com/en-US/centric/job/Toronto-ON/Azure-Cloud-Engineer_JR397": {
       "locations": [
@@ -342,11 +344,11 @@
     },
     "https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Bengaluru-Karntaka-India/Software-Network-Engineer---TAC-Support_1211898-2": {
       "locations": [],
-      "fetched": "2026-12-17"
+      "fetched": "2026-12-21"
     },
     "https://hpe.wd5.myworkdayjobs.com/en-US/wfmathpe/job/Bengaluru-Karntaka-India/Software-Network-Engineer---TAC-Support_1211898-1": {
       "locations": [],
-      "fetched": "2026-12-17"
+      "fetched": "2026-12-21"
     },
     "https://hubinternational.wd1.myworkdayjobs.com/en-US/hubinternational/job/Toronto-ON/Software-Developer_R0039600-1": {
       "locations": [
@@ -447,7 +449,7 @@
     },
     "https://jobs.smartrecruiters.com/Playtech/744000162022600-cloud-security-engineer?oga=true": {
       "locations": [],
-      "fetched": "2026-12-17"
+      "fetched": "2026-12-21"
     },
     "https://lifeworks.wd3.myworkdayjobs.com/en-US/external/job/Toronto-Ontario-Canada/System-Analyst_R-22736": {
       "locations": [],
@@ -479,7 +481,7 @@
     },
     "https://outpace.in/careers/co/kolkata-mumbai/88.E6D/financial-data-analyst-job-code-172/all/": {
       "locations": [],
-      "fetched": "2026-12-17"
+      "fetched": "2026-12-21"
     },
     "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Machine-Learning-Engineer--Fraud--Crypto---Debit-Card-_R0139149": {
       "locations": [
@@ -529,17 +531,29 @@
       ],
       "fetched": "2026-12-19"
     },
+    "https://rbc.wd3.myworkdayjobs.com/en-US/rbcearlytalent1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837-2": {
+      "locations": [],
+      "fetched": "2026-12-21"
+    },
+    "https://rbc.wd3.myworkdayjobs.com/en-US/rbcearlytalent1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627-2": {
+      "locations": [],
+      "fetched": "2026-12-21"
+    },
+    "https://rbc.wd3.myworkdayjobs.com/en-US/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837-1": {
+      "locations": [],
+      "fetched": "2026-12-21"
+    },
     "https://sartorius.wd3.myworkdayjobs.com/en-US/sartoriuscareers/job/Guxhagen/Associate-Software-Engineer--x-f-m--_R43441": {
       "locations": [],
       "fetched": "2026-12-20"
     },
     "https://simcorp.wd3.myworkdayjobs.com/en-US/simcorp_jobs/job/Buenos-Aires/Software-Engineer---Risk-Analytics-Quality-Assurance_R-213091-1": {
       "locations": [],
-      "fetched": "2026-12-17"
+      "fetched": "2026-12-21"
     },
     "https://simcorp.wd3.myworkdayjobs.com/en-US/simcorp_jobs/job/Pistoia/Sofia-Developer_R-212998": {
       "locations": [],
-      "fetched": "2026-12-17"
+      "fetched": "2026-12-21"
     },
     "https://spgi.wd5.myworkdayjobs.com/en-US/spgi_careers/job/Mexico-City-MX/Gen-AI-Engineer_332947-1": {
       "locations": [
@@ -561,7 +575,7 @@
     },
     "https://statestreet.wd1.myworkdayjobs.com/en-US/global/job/Gdansk-Poland/Junior-Software-Engineer---SA_R-799312-1": {
       "locations": [],
-      "fetched": "2026-12-17"
+      "fetched": "2026-12-21"
     },
     "https://tiaa.wd1.myworkdayjobs.com/en-US/search/job/Pune-IND/XMLNAME-509647---Senior-Associate---Controls-Delivery_R251000068-1": {
       "locations": [
@@ -601,7 +615,7 @@
     },
     "https://www.tracelink.com/about/culture-and-careers/jobs?gh_jid=5286608007": {
       "locations": [],
-      "fetched": "2026-12-17"
+      "fetched": "2026-12-21"
     }
   }
 }
