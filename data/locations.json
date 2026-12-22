@@ -262,13 +262,6 @@
       ],
       "fetched": "2026-12-11"
     },
-    "https://jobs.ashbyhq.com/voodoo/517d9ff3-7632-4225-a31e-3f1da873d157": {
-      "locations": [
-        "Paris, France",
-        "Lisboa, Portugal"
-      ],
-      "fetched": "2026-11-29"
-    },
     "https://mercedesbenztechinnovation.wd3.myworkdayjobs.com/en-US/mbti_jobportal/job/Stuttgart/Werkstudent-Product-Management---AI-Solutions--m-w-d-x-_R0007097": {
       "locations": [],
       "fetched": "2026-12-21"
@@ -361,8 +354,11 @@
       "fetched": "2026-12-20"
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shenzhen/System-Software-Engineer-Intern--Autonomous-Vehicles---2027_JR2028172": {
-      "locations": [],
-      "fetched": "2026-12-18"
+      "locations": [
+        "China, Shenzhen",
+        "China, Shanghai"
+      ],
+      "fetched": "2026-12-22"
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Switzerland-Zurich/AI-Compiler-Formal-Verification-Intern_JR2027025": {
       "locations": [],

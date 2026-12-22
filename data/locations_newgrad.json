@@ -2,7 +2,7 @@
   "locations": {
     "https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/Xinhui-Guangdong-China/AI-Application-Engineer_JR00055965": {
       "locations": [],
-      "fetched": "2026-12-18"
+      "fetched": "2026-12-22"
     },
     "https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Kronberg/Junior-Hybrid-Cloud---Agentic-AI-Analyst--all-genders-_R00383004": {
       "locations": [],
@@ -134,7 +134,7 @@
         "Athens, Greece",
         "Thessaloniki, Greece"
       ],
-      "fetched": "2026-11-21"
+      "fetched": "2026-12-22"
     },
     "https://apply.workable.com/european-dynamics/j/FB5FEAB4D8/": {
       "locations": [
@@ -214,28 +214,6 @@
       ],
       "fetched": "2026-11-23"
     },
-    "https://apply.workable.com/supportyourapp/j/2AB17F8EE5/": {
-      "locations": [
-        "Brasília, Brazil",
-        "Buenos Aires, Argentina",
-        "Colombia",
-        "Mexico City, Mexico",
-        "Uruguay",
-        "Lima, Peru"
-      ],
-      "fetched": "2026-12-19"
-    },
-    "https://apply.workable.com/supportyourapp/j/93F7495F9E/": {
-      "locations": [
-        "Varna, Bulgaria",
-        "Burgas, Bulgaria",
-        "Banja Luka, Bosnia and Herzegovina",
-        "Tuzla, Bosnia and Herzegovina",
-        "Durrës, Albania",
-        "Albania"
-      ],
-      "fetched": "2026-12-19"
-    },
     "https://apply.workable.com/supportyourapp/j/AFE181276E/": {
       "locations": [
         "Belgrade, Serbia",
@@ -244,17 +222,6 @@
         "Johannesburg, South Africa",
         "Novi Sad, Serbia",
         "Cape Town, South Africa"
-      ],
-      "fetched": "2026-12-19"
-    },
-    "https://apply.workable.com/supportyourapp/j/DF61FC3E3F/": {
-      "locations": [
-        "Philippines",
-        "Kumanovo, North Macedonia",
-        "Bitola, North Macedonia",
-        "Mumbai, India",
-        "Gyumri, Armenia",
-        "Yerevan, Armenia"
       ],
       "fetched": "2026-12-19"
     },
@@ -281,11 +248,8 @@
       "fetched": "2026-11-29"
     },
     "https://careers-bdobelgium.icims.com/jobs/1760/software-%28erp%29-implementation-junior-consultant-%28start-asap%29/job": {
-      "locations": [
-        "Zaventem, VBR, Belgium",
-        "Antwerp, VAN, Belgium"
-      ],
-      "fetched": "2026-11-21"
+      "locations": [],
+      "fetched": "2026-12-22"
     },
     "https://careers-personifyhealth.icims.com/jobs/4879/devops-engineer-i/job": {
       "locations": [
@@ -360,8 +324,11 @@
       "fetched": "2026-12-03"
     },
     "https://iqvia.wd1.myworkdayjobs.com/en-US/iqvia/job/Mexico-City-Mexico/Proposal-Developer_R1576495": {
-      "locations": [],
-      "fetched": "2026-12-18"
+      "locations": [
+        "Mexico City, Mexico",
+        "São Paulo, Brazil"
+      ],
+      "fetched": "2026-12-22"
     },
     "https://jj.wd5.myworkdayjobs.com/en-US/jj/job/PENJERLA-Telangana-India/Junior-SAP-Datasphere-Developer_R-116331": {
       "locations": [],
@@ -453,11 +420,17 @@
     },
     "https://lifeworks.wd3.myworkdayjobs.com/en-US/external/job/Toronto-Ontario-Canada/System-Analyst_R-22736": {
       "locations": [],
-      "fetched": "2026-12-18"
+      "fetched": "2026-12-22"
     },
-    "https://mmc.wd1.myworkdayjobs.com/en-US/careers/job/Berlin---Mittelstrasse/XMLNAME-2027-Oliver-Wyman---Data---Analytics-Consulting---Analyst--m-f-d----Berlin_R_366629": {
-      "locations": [],
-      "fetched": "2026-12-19"
+    "https://mmc.wd1.myworkdayjobs.com/en-US/mmc/job/Berlin---Mittelstrasse/XMLNAME-2027-Oliver-Wyman---Data---Analytics-Consulting---Analyst--m-f-d----Berlin_R_366629-1": {
+      "locations": [
+        "Berlin - Mittelstrasse",
+        "Frankfurt - Friedrich",
+        "Munich - Müllerstrasse",
+        "Hamburg - Brandstwiete",
+        "Düsseldorf - Ko Quartier"
+      ],
+      "fetched": "2026-12-22"
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/Developer-Technology-Engineer---New-College-Graduate-2027_JR2023566": {
       "locations": [
@@ -505,8 +478,11 @@
       "fetched": "2026-12-15"
     },
     "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer--iOS_R0139495": {
-      "locations": [],
-      "fetched": "2026-12-18"
+      "locations": [
+        "Bangalore, Karnataka, India",
+        "Chennai, Tamil Nadu, India"
+      ],
+      "fetched": "2026-12-22"
     },
     "https://portal.careers.hsbc.com/careers/job/563774612694307": {
       "locations": [
@@ -531,15 +507,7 @@
       ],
       "fetched": "2026-12-19"
     },
-    "https://rbc.wd3.myworkdayjobs.com/en-US/rbcearlytalent1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837-2": {
-      "locations": [],
-      "fetched": "2026-12-21"
-    },
     "https://rbc.wd3.myworkdayjobs.com/en-US/rbcearlytalent1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627-2": {
-      "locations": [],
-      "fetched": "2026-12-21"
-    },
-    "https://rbc.wd3.myworkdayjobs.com/en-US/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837-1": {
       "locations": [],
       "fetched": "2026-12-21"
     },
@@ -616,6 +584,14 @@
     "https://www.tracelink.com/about/culture-and-careers/jobs?gh_jid=5286608007": {
       "locations": [],
       "fetched": "2026-12-21"
+    },
+    "https://www.wppproduction.com/careers/jobs/6293183004?gh_jid=6293183004": {
+      "locations": [
+        "India - Chennai GCH",
+        "Chennai, India",
+        "Mumbai, India"
+      ],
+      "fetched": "2026-12-22"
     }
   }
 }
