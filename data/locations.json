@@ -24,13 +24,17 @@
     },
     "https://accenture.wd103.myworkdayjobs.com/en-US/avanadecareers/job/Assago-Via-del-Mulino-11a/Front-end-Developer-Intern---Sitecore---AI-Academy_R00371685-1": {
       "locations": [],
-      "fetched": "2026-12-19"
+      "fetched": "2026-12-23"
     },
     "https://ag.wd3.myworkdayjobs.com/en-US/airbus/job/Stuttgart-Area/Praktikum--AI-Softwareentwicklung---d-m-w-_JR10460095": {
       "locations": [
         "Backnang, Germany"
       ],
       "fetched": "2026-11-29"
+    },
+    "https://app.dover.io/apply/job/6c4d107f-ddc3-486b-b38d-c14b2026ba5a/": {
+      "locations": [],
+      "fetched": "2026-12-23"
     },
     "https://app.dover.io/apply/job/c45bfc56-9c35-4c95-91a2-7b618adb0b19/": {
       "locations": [],
@@ -64,7 +68,7 @@
     },
     "https://bitmovin.com/careers/8916523002?gh_jid=8916523002": {
       "locations": [],
-      "fetched": "2026-12-19"
+      "fetched": "2026-12-23"
     },
     "https://careers-international-realpagepms.icims.com/jobs/14422/intern-%28technical-internship%29-%7c-software%2c-analytics-%26-ai-for-property-management-operations/job": {
       "locations": [
@@ -111,10 +115,6 @@
       ],
       "fetched": "2026-12-04"
     },
-    "https://ing.wd3.myworkdayjobs.com/en-US/icsgblcor/job/TRC-Amsterdam---Treasury-Center/MSc-Internship-Financial-Markets---Quantitative-Analytics_REQ-10126414": {
-      "locations": [],
-      "fetched": "2026-12-20"
-    },
     "https://job-boards.eu.greenhouse.io/bybit/jobs/5083488101": {
       "locations": [
         "Hong Kong",
@@ -132,7 +132,7 @@
         "Cambridge, UK",
         "London, UK"
       ],
-      "fetched": "2026-11-22"
+      "fetched": "2026-12-23"
     },
     "https://job-boards.greenhouse.io/graphcore/jobs/8894738002": {
       "locations": [
@@ -143,7 +143,7 @@
         "Cambridge, UK",
         "London, UK"
       ],
-      "fetched": "2026-11-22"
+      "fetched": "2026-12-23"
     },
     "https://job-boards.greenhouse.io/gravitonresearchcapital/jobs/8899671002": {
       "locations": [
@@ -337,18 +337,6 @@
       ],
       "fetched": "2026-12-17"
     },
-    "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/Software-Engineering-Intern--DLFW-Comms---2027_JR2025701": {
-      "locations": [
-        "China, Shanghai, China"
-      ],
-      "fetched": "2026-12-17"
-    },
-    "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/Software-Engineering-Intern--NCCL---2027_JR2029488": {
-      "locations": [
-        "China, Shanghai, China"
-      ],
-      "fetched": "2026-11-30"
-    },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shenzhen/AI-Developer-Technology-Engineering-Intern---2027_JR2024818": {
       "locations": [],
       "fetched": "2026-12-20"
@@ -376,7 +364,7 @@
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Vietnam-Hanoi/KHAI-Agentic-AI-Platform-Intern-2027_JR2031448": {
       "locations": [],
-      "fetched": "2026-12-19"
+      "fetched": "2026-12-23"
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Vietnam-Hanoi/Software-Engineering-Intern--Cosmos-Engineering---2027_JR2031549": {
       "locations": [],
@@ -390,19 +378,23 @@
     },
     "https://nxp.wd3.myworkdayjobs.com/en-US/careers/job/Shanghai-Pudong/Software-Intern---Linux-Yocto_R-10066605-1": {
       "locations": [],
-      "fetched": "2026-12-19"
+      "fetched": "2026-12-23"
     },
     "https://nxp.wd3.myworkdayjobs.com/en-US/careers/job/Shanghai-Pudong/Software-Intern--Linux-Yocto_R-10066617": {
       "locations": [],
-      "fetched": "2026-12-19"
+      "fetched": "2026-12-23"
     },
     "https://path.wd1.myworkdayjobs.com/en-US/external/job/India-Remote-New-Delhi/Data-Analytics---AI-Intern--Monitoring---Evaluation-_JR3017": {
       "locations": [],
       "fetched": "2026-12-20"
     },
-    "https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Basel/Workforce-Optimization---Strategies--Data-Science--Intern_202609-124186": {
+    "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Machine-Learning--AI-Intern_R0139940": {
       "locations": [],
-      "fetched": "2026-12-19"
+      "fetched": "2026-12-23"
+    },
+    "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer-Intern_R0138921": {
+      "locations": [],
+      "fetched": "2026-12-23"
     },
     "https://saputo.wd5.myworkdayjobs.com/en-US/saputo_external_careers/job/Georgetown-ON/Intern--Trade-Promotion-Management-Business-and-Data-Analyst_JR68377-1": {
       "locations": [
@@ -411,6 +403,10 @@
       ],
       "fetched": "2026-11-30"
     },
+    "https://weir.wd3.myworkdayjobs.com/en-US/weir_external_careers/job/Ottawa/AI-Data-Analyst---Engineering-Student-COOP---Stagiaire-coop-en-gnie---Analyste-de-donnes-en-intelligence-artificielle--IA----NETE_R0041430": {
+      "locations": [],
+      "fetched": "2026-12-23"
+    },
     "https://www.google.com/about/careers/applications/jobs/results/109976286780105414": {
       "locations": [
         "Bengaluru, Karnataka, India",
@@ -418,23 +414,9 @@
       ],
       "fetched": "2026-12-11"
     },
-    "https://www.google.com/about/careers/applications/jobs/results/112518690523488966": {
-      "locations": [
-        "Waterloo, ON, Canada"
-      ],
-      "fetched": "2026-12-09"
-    },
     "https://www.jumptrading.com/hr/job?gh_jid=8027860": {
       "locations": [],
-      "fetched": "2026-12-19"
-    },
-    "https://www.jumptrading.com/hr/job?gh_jid=8027923": {
-      "locations": [],
-      "fetched": "2026-12-19"
-    },
-    "https://www.jumptrading.com/hr/job?gh_jid=8027938": {
-      "locations": [],
-      "fetched": "2026-12-19"
+      "fetched": "2026-12-23"
     },
     "https://www.metacareers.com/jobs/1122232790428355": {
       "locations": [
