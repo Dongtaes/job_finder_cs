@@ -1,15 +1,5 @@
 {
   "locations": {
-    "https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Warsaw/Software-Engineer--C----Internship-Program--She-He-They-_R00375758-1": {
-      "locations": [
-        "Warsaw",
-        "Lodz",
-        "Krakow",
-        "Wroclaw, Dominikanski Center",
-        "Katowice"
-      ],
-      "fetched": "2026-12-07"
-    },
     "https://accenture.wd103.myworkdayjobs.com/en-US/avanadecareers/job/Assago-Via-del-Mulino-11a/Front-end-Developer-Intern---Sitecore---AI-Academy_R00371676": {
       "locations": [
         "Assago, Via del Mulino 11a, Italy"
@@ -58,14 +48,6 @@
       ],
       "fetched": "2026-12-11"
     },
-    "https://bdo.wd3.myworkdayjobs.com/en-US/bdo/job/Toronto---Bay-St/Co-op-or-Intern--Full-Stack-Developer--January-2027-_JR7057": {
-      "locations": [
-        "Toronto - Bay St",
-        "Ottawa - Kent St",
-        "Oakville"
-      ],
-      "fetched": "2026-11-29"
-    },
     "https://bitmovin.com/careers/8916523002?gh_jid=8916523002": {
       "locations": [],
       "fetched": "2026-12-23"
@@ -86,11 +68,15 @@
     },
     "https://criteo.wd3.myworkdayjobs.com/en-US/criteo_career_site/job/Paris/Machine-Learning-Engineer-Intern_r14933": {
       "locations": [],
-      "fetched": "2026-12-20"
+      "fetched": "2026-12-24"
     },
     "https://criteo.wd3.myworkdayjobs.com/en-US/criteo_career_site/job/Paris/Software-Engineer-Intern---Front-End-or-Fullstack_r16311": {
       "locations": [],
-      "fetched": "2026-12-20"
+      "fetched": "2026-12-24"
+    },
+    "https://eng.wd3.myworkdayjobs.com/en-US/externalcareers/job/Roma--Ple-Agricoltura/Data-Analyst---Reporting-Analyst-Intern_JR105566": {
+      "locations": [],
+      "fetched": "2026-12-24"
     },
     "https://fticonsulting.wd108.myworkdayjobs.com/en-US/fticonsultingcareers/job/Frankfurt-Germany/Praktikant--m-w-d--Data---AI_JR261104": {
       "locations": [
@@ -107,13 +93,6 @@
         "London, United Kingdom"
       ],
       "fetched": "2026-12-01"
-    },
-    "https://heinz.wd1.myworkdayjobs.com/en-US/kraftheinz_careers/job/Nijmegen/Data-Analyst-Intern_R-108038": {
-      "locations": [
-        "Nijmegen",
-        "Amsterdam"
-      ],
-      "fetched": "2026-12-04"
     },
     "https://job-boards.eu.greenhouse.io/bybit/jobs/5083488101": {
       "locations": [
@@ -339,7 +318,7 @@
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shenzhen/AI-Developer-Technology-Engineering-Intern---2027_JR2024818": {
       "locations": [],
-      "fetched": "2026-12-20"
+      "fetched": "2026-12-24"
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shenzhen/System-Software-Engineer-Intern--Autonomous-Vehicles---2027_JR2028172": {
       "locations": [
@@ -350,17 +329,11 @@
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Switzerland-Zurich/AI-Compiler-Formal-Verification-Intern_JR2027025": {
       "locations": [],
-      "fetched": "2026-12-20"
+      "fetched": "2026-12-24"
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Vietnam-Hanoi/AI-Acceleration-and-Optimization-Intern---2027_JR2031426": {
       "locations": [],
-      "fetched": "2026-12-20"
-    },
-    "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Vietnam-Hanoi/AI-Research-Intern--TAO-Multi-Modal-Model-Development---2026_JR2021301": {
-      "locations": [
-        "Vietnam, Hanoi, Vietnam"
-      ],
-      "fetched": "2026-12-13"
+      "fetched": "2026-12-24"
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Vietnam-Hanoi/KHAI-Agentic-AI-Platform-Intern-2027_JR2031448": {
       "locations": [],
@@ -368,7 +341,7 @@
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Vietnam-Hanoi/Software-Engineering-Intern--Cosmos-Engineering---2027_JR2031549": {
       "locations": [],
-      "fetched": "2026-12-20"
+      "fetched": "2026-12-24"
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Vietnam-Ho-Chi-Minh-City/Software-Engineer-Intern--AI-Agent-Platform---Summer-2027_JR2031453": {
       "locations": [
@@ -386,13 +359,9 @@
     },
     "https://path.wd1.myworkdayjobs.com/en-US/external/job/India-Remote-New-Delhi/Data-Analytics---AI-Intern--Monitoring---Evaluation-_JR3017": {
       "locations": [],
-      "fetched": "2026-12-20"
+      "fetched": "2026-12-24"
     },
     "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Machine-Learning--AI-Intern_R0139940": {
-      "locations": [],
-      "fetched": "2026-12-23"
-    },
-    "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer-Intern_R0138921": {
       "locations": [],
       "fetched": "2026-12-23"
     },

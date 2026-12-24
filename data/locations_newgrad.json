@@ -14,7 +14,7 @@
     },
     "https://accenture.wd103.myworkdayjobs.com/en-US/avanadecareers/job/Krakow/Junior-Data-Engineer_R00377954": {
       "locations": [],
-      "fetched": "2026-12-20"
+      "fetched": "2026-12-24"
     },
     "https://accenture.wd103.myworkdayjobs.com/en-US/avanadecareers/job/Stockholm/Junior-Data-Engineer-Microsoft-Fabric---Azure_R00362624": {
       "locations": [
@@ -53,15 +53,9 @@
       ],
       "fetched": "2026-12-11"
     },
-    "https://analogdevices.wd1.myworkdayjobs.com/en-US/external/job/Philippines-Cavite-jp/Associate-Engineer--Software-Support-Engineering_R267510": {
-      "locations": [
-        "Philippines, Cavite (jp)"
-      ],
-      "fetched": "2026-11-29"
-    },
     "https://app.dover.io/apply/job/036ca45f-e7a6-4652-915f-0c545a49d3ba/": {
       "locations": [],
-      "fetched": "2026-12-20"
+      "fetched": "2026-12-24"
     },
     "https://app.dover.io/apply/job/061b3c96-479a-4b09-b323-6f4e3226743f/": {
       "locations": [],
@@ -169,7 +163,7 @@
         "Hong Kong",
         "Shenzhen, China"
       ],
-      "fetched": "2026-11-23"
+      "fetched": "2026-12-24"
     },
     "https://apply.workable.com/moomoo/j/876883710A/": {
       "locations": [
@@ -197,14 +191,14 @@
         "Hong Kong",
         "Shenzhen, China"
       ],
-      "fetched": "2026-11-23"
+      "fetched": "2026-12-24"
     },
     "https://apply.workable.com/moomoo/j/EA926D35D8/": {
       "locations": [
         "Hong Kong",
         "Shenzhen, China"
       ],
-      "fetched": "2026-11-23"
+      "fetched": "2026-12-24"
     },
     "https://aviatrix.com/careers/?gh_jid=4759953005": {
       "locations": [],
@@ -250,13 +244,6 @@
       ],
       "fetched": "2026-12-11"
     },
-    "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/Bangalore-India/Cloud-Engineer_2032930-1": {
-      "locations": [
-        "Bangalore, India",
-        "Hyderabad, India"
-      ],
-      "fetched": "2026-12-03"
-    },
     "https://dyson.wd3.myworkdayjobs.com/en-US/dyson_careers/job/Singapore---St-James-Power-Station-Headquarters/Robotics-Software-Engineer_JR37744": {
       "locations": [],
       "fetched": "2026-12-23"
@@ -294,7 +281,7 @@
     },
     "https://jj.wd5.myworkdayjobs.com/en-US/jj/job/PENJERLA-Telangana-India/Junior-SAP-Datasphere-Developer_R-116331": {
       "locations": [],
-      "fetched": "2026-12-20"
+      "fetched": "2026-12-24"
     },
     "https://job-boards.greenhouse.io/axon/jobs/8001665003": {
       "locations": [
@@ -377,6 +364,13 @@
       "locations": [],
       "fetched": "2026-12-22"
     },
+    "https://lockheedmartin.eightfold.ai/careers/job/996478573934": {
+      "locations": [
+        "Williamtown, NSW,AU, Australia",
+        "Mawson Lakes, SA,AU, Australia"
+      ],
+      "fetched": "2026-12-24"
+    },
     "https://mmc.wd1.myworkdayjobs.com/en-US/mmc/job/Berlin---Mittelstrasse/XMLNAME-2027-Oliver-Wyman---Data---Analytics-Consulting---Analyst--m-f-d----Berlin_R_366629-1": {
       "locations": [
         "Berlin - Mittelstrasse",
@@ -397,7 +391,7 @@
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Taiwan-Taipei/PCB-Design-EDA-and-AI-Engineer---New-College-Graduate-2027_JR2027611": {
       "locations": [],
-      "fetched": "2026-12-20"
+      "fetched": "2026-12-24"
     },
     "https://nxp.wd116.myworkdayjobs.com/en-US/careers/job/Munich/AI-ML-Optimization-Engineer--Edge-AI---Graduate---f-m-d-_R-10068468": {
       "locations": [
@@ -410,36 +404,13 @@
       "locations": [],
       "fetched": "2026-12-21"
     },
-    "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Machine-Learning-Engineer--Fraud--Crypto---Debit-Card-_R0139149": {
-      "locations": [
-        "Bangalore, Karnataka, India",
-        "Chennai, Tamil Nadu, India"
-      ],
-      "fetched": "2026-12-09"
-    },
-    "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer--Back-End_R0139595": {
+    "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer--Back-End_R0139596": {
       "locations": [],
-      "fetched": "2026-12-23"
-    },
-    "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer--iOS_R0139494-1": {
-      "locations": [
-        "Bangalore, Karnataka, India",
-        "Chennai, Tamil Nadu, India"
-      ],
-      "fetched": "2026-12-15"
-    },
-    "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer--iOS_R0139495": {
-      "locations": [
-        "Bangalore, Karnataka, India",
-        "Chennai, Tamil Nadu, India"
-      ],
-      "fetched": "2026-12-22"
+      "fetched": "2026-12-24"
     },
     "https://prometeia.wd3.myworkdayjobs.com/en-US/prometeia_external_career_portal/job/Milano---Brera/Junior-Cloud-Native-Engineer_JR100158-1": {
-      "locations": [
-        "Milano - Brera, Italy"
-      ],
-      "fetched": "2026-11-23"
+      "locations": [],
+      "fetched": "2026-12-24"
     },
     "https://raisingthevillage.breezy.hr/p/2a602b3650ea01-data-engineer": {
       "locations": [
@@ -453,7 +424,7 @@
     },
     "https://sartorius.wd3.myworkdayjobs.com/en-US/sartoriuscareers/job/Guxhagen/Associate-Software-Engineer--x-f-m--_R43441": {
       "locations": [],
-      "fetched": "2026-12-20"
+      "fetched": "2026-12-24"
     },
     "https://simcorp.wd3.myworkdayjobs.com/en-US/simcorp_jobs/job/Buenos-Aires/Software-Engineer---Risk-Analytics-Quality-Assurance_R-213091-1": {
       "locations": [],
@@ -493,7 +464,7 @@
         "Singapore - Insourcing",
         "APAC - Singapore - Singapore"
       ],
-      "fetched": "2026-11-23"
+      "fetched": "2026-12-24"
     },
     "https://www.dremio.com/careers/job-postings/?gh_jid=8220105003": {
       "locations": [
