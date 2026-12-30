@@ -41,33 +41,9 @@
       ],
       "fetched": "2026-12-11"
     },
-    "https://app.dover.io/apply/job/036ca45f-e7a6-4652-915f-0c545a49d3ba/": {
-      "locations": [],
-      "fetched": "2026-12-28"
-    },
-    "https://app.dover.io/apply/job/061b3c96-479a-4b09-b323-6f4e3226743f/": {
-      "locations": [],
-      "fetched": "2026-12-29"
-    },
-    "https://app.dover.io/apply/job/106f5f19-65f2-4524-955f-75f2405fba48/": {
-      "locations": [],
-      "fetched": "2026-12-29"
-    },
-    "https://app.dover.io/apply/job/2ffd88dc-b743-4746-8a17-41c62918efb0/": {
-      "locations": [],
-      "fetched": "2026-12-29"
-    },
     "https://app.dover.io/apply/job/8f2ff53b-b593-4923-a17c-5807a5e9d5ee/": {
       "locations": [],
       "fetched": "2026-12-28"
-    },
-    "https://app.dover.io/apply/job/926aa209-0f66-40de-aff2-677a4040e9ff/": {
-      "locations": [],
-      "fetched": "2026-12-29"
-    },
-    "https://app.dover.io/apply/job/9491b558-9ba1-47ba-988f-b412f38aeae1/": {
-      "locations": [],
-      "fetched": "2026-12-29"
     },
     "https://app.dover.io/apply/job/e7d57faf-9635-49e3-ac3d-a88e726cb921/": {
       "locations": [],
@@ -217,18 +193,6 @@
       "locations": [],
       "fetched": "2026-12-29"
     },
-    "https://bitdeer.breezy.hr/p/57f4a6737b1c-sre-monitoring-platform-software-engineer": {
-      "locations": [
-        "Penang, Malaysia"
-      ],
-      "fetched": "2026-12-20"
-    },
-    "https://bitdeer.breezy.hr/p/7b4941057fd1-ai-engineering-graduate-talent-trainee": {
-      "locations": [
-        "Singapore"
-      ],
-      "fetched": "2026-12-20"
-    },
     "https://careers-personifyhealth.icims.com/jobs/4879/devops-engineer-i/job": {
       "locations": [],
       "fetched": "2026-12-29"
@@ -340,21 +304,13 @@
       ],
       "fetched": "2026-12-24"
     },
-    "https://mmc.wd1.myworkdayjobs.com/en-US/careers/job/Berlin---Mittelstrasse/XMLNAME-2027-Oliver-Wyman---Data---Analytics-Consulting---Analyst--m-f-d----Berlin_R_366629": {
-      "locations": [],
-      "fetched": "2026-12-28"
-    },
     "https://mmc.wd1.myworkdayjobs.com/en-US/mmc/job/Berlin---Mittelstrasse/XMLNAME-2027-Oliver-Wyman---Data---Analytics-Consulting---Analyst--m-f-d----Berlin_R_366629-1": {
       "locations": [],
       "fetched": "2026-12-29"
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Palestine-Rawabi/Software-QA-Engineer--DOCA-Host_JR2029966": {
-      "locations": [
-        "Palestine, Rawabi",
-        "Palestine, Hebron",
-        "Palestine, Nablus"
-      ],
-      "fetched": "2026-11-29"
+      "locations": [],
+      "fetched": "2026-12-30"
     },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Taiwan-Taipei/PCB-Design-EDA-and-AI-Engineer---New-College-Graduate-2027_JR2027611": {
       "locations": [
@@ -384,9 +340,9 @@
       "locations": [],
       "fetched": "2026-12-28"
     },
-    "https://rbc.wd3.myworkdayjobs.com/en-US/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837-1": {
+    "https://rbc.wd3.myworkdayjobs.com/en-US/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627-1": {
       "locations": [],
-      "fetched": "2026-12-28"
+      "fetched": "2026-12-30"
     },
     "https://relx.wd3.myworkdayjobs.com/en-US/lexisnexislegal/job/Cape-Town/Junior-Software-Engineer_R121310": {
       "locations": [],
@@ -422,20 +378,6 @@
       "locations": [],
       "fetched": "2026-12-29"
     },
-    "https://tiaa.wd1.myworkdayjobs.com/en-US/search/job/Pune-IND/XMLNAME-509647---Senior-Associate---Controls-Delivery_R251000068-1": {
-      "locations": [
-        "Pune, IND",
-        "Mumbai, India"
-      ],
-      "fetched": "2026-12-09"
-    },
-    "https://www.axiomlaw.com/careers/lawyers/available-positions/8901836002?gh_jid=8901836002": {
-      "locations": [
-        "Singapore - Insourcing",
-        "APAC - Singapore - Singapore"
-      ],
-      "fetched": "2026-12-24"
-    },
     "https://www.comeet.com/jobs/outpaceconsulting/FA.00B/financial-data-analyst--job-code--172-/88.E6D": {
       "locations": [],
       "fetched": "2026-12-29"
@@ -447,10 +389,6 @@
         "United Kingdom - Remote"
       ],
       "fetched": "2026-12-15"
-    },
-    "https://www.google.com/about/careers/applications/jobs/results/113098495807627974": {
-      "locations": [],
-      "fetched": "2026-12-28"
     },
     "https://www.google.com/about/careers/applications/jobs/results/139608513574773446": {
       "locations": [
