@@ -121,7 +121,7 @@
         "Hong Kong",
         "Shenzhen, China"
       ],
-      "fetched": "2026-11-30"
+      "fetched": "2026-12-31"
     },
     "https://apply.workable.com/moomoo/j/389E02254B/": {
       "locations": [
@@ -179,6 +179,13 @@
       ],
       "fetched": "2026-12-24"
     },
+    "https://apply.workable.com/ottimate/j/F69515F99C/": {
+      "locations": [
+        "Mexico",
+        "Argentina"
+      ],
+      "fetched": "2026-12-31"
+    },
     "https://auric.breezy.hr/p/708b34244b92-junior-full-stack-web-developer": {
       "locations": [
         "Indonesia"
@@ -197,9 +204,9 @@
       "locations": [],
       "fetched": "2026-12-29"
     },
-    "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/351693": {
+    "https://centrica.wd3.myworkdayjobs.com/en-US/centrica/job/Reading/Cloud-Defence-Associate-Engineer_R0092949": {
       "locations": [],
-      "fetched": "2026-12-29"
+      "fetched": "2026-12-31"
     },
     "https://centricsoftware.wd501.myworkdayjobs.com/en-US/centric/job/Toronto-ON/Azure-Cloud-Engineer_JR397": {
       "locations": [
@@ -219,6 +226,12 @@
       "locations": [],
       "fetched": "2026-12-28"
     },
+    "https://fiserv.wd5.myworkdayjobs.com/en-US/ext/job/Sao-Paulo---Paulista-Brazil/AI---Software-Engineering---Advisor--I_R-10409606": {
+      "locations": [
+        "Sao Paulo - Paulista, Brazil"
+      ],
+      "fetched": "2026-12-31"
+    },
     "https://hubinternational.wd1.myworkdayjobs.com/en-US/hubinternational/job/Toronto-ON/Software-Developer_R0039600-1": {
       "locations": [
         "Toronto, ON",
@@ -228,23 +241,12 @@
       ],
       "fetched": "2026-12-03"
     },
-    "https://iqvia.wd1.myworkdayjobs.com/en-US/iqvia/job/Bangalore-India/AI-Engineer_R1580096": {
-      "locations": [],
-      "fetched": "2026-12-29"
-    },
     "https://iqvia.wd1.myworkdayjobs.com/en-US/iqvia/job/Mexico-City-Mexico/Proposal-Developer_R1576495": {
       "locations": [
         "Mexico City, Mexico",
         "São Paulo, Brazil"
       ],
       "fetched": "2026-12-22"
-    },
-    "https://jj.wd5.myworkdayjobs.com/en-US/jj/job/PENJERLA-Telangana-India/Junior-SAP-Datasphere-Developer_R-116331": {
-      "locations": [
-        "PENJERLA, Telangana, India",
-        "Bangalore, Karnataka, India"
-      ],
-      "fetched": "2026-12-28"
     },
     "https://job-boards.greenhouse.io/axon/jobs/8001665003": {
       "locations": [
@@ -304,10 +306,6 @@
       ],
       "fetched": "2026-12-24"
     },
-    "https://mmc.wd1.myworkdayjobs.com/en-US/mmc/job/Berlin---Mittelstrasse/XMLNAME-2027-Oliver-Wyman---Data---Analytics-Consulting---Analyst--m-f-d----Berlin_R_366629-1": {
-      "locations": [],
-      "fetched": "2026-12-29"
-    },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Palestine-Rawabi/Software-QA-Engineer--DOCA-Host_JR2029966": {
       "locations": [],
       "fetched": "2026-12-30"
@@ -336,9 +334,9 @@
       ],
       "fetched": "2026-12-19"
     },
-    "https://rbc.wd3.myworkdayjobs.com/en-US/rbcearlytalent1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627-2": {
+    "https://rbc.wd3.myworkdayjobs.com/en-US/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837-1": {
       "locations": [],
-      "fetched": "2026-12-28"
+      "fetched": "2026-12-31"
     },
     "https://rbc.wd3.myworkdayjobs.com/en-US/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627-1": {
       "locations": [],
@@ -377,6 +375,10 @@
     "https://spgi.wd5.myworkdayjobs.com/en-US/spgi_internal/job/Mexico-City-MX/Gen-AI-Engineer_332947": {
       "locations": [],
       "fetched": "2026-12-29"
+    },
+    "https://taskus.wd1.myworkdayjobs.com/en-US/careers/job/Pasig-NCR-Philippines/IT-Applications-Support--Tier-2-_R_2609_12663": {
+      "locations": [],
+      "fetched": "2026-12-31"
     },
     "https://www.comeet.com/jobs/outpaceconsulting/FA.00B/financial-data-analyst--job-code--172-/88.E6D": {
       "locations": [],
