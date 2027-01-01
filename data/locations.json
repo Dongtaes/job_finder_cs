@@ -17,16 +17,28 @@
       "fetched": "2026-12-19"
     },
     "https://accenture.wd103.myworkdayjobs.com/en-US/avanadecareers/job/Assago-Via-del-Mulino-11a/Front-end-Developer-Intern---Sitecore---AI-Academy_R00371685-1": {
+      "locations": [
+        "Assago, Via del Mulino 11a, Italy"
+      ],
+      "fetched": "2027-01-01"
+    },
+    "https://accenture.wd103.myworkdayjobs.com/en-US/avanadecareers/job/Barcelona-La-Rotonda/Avanade-Campus--Prcticas-en-Artificial-Intelligence-HUB-Abril-2027_R00383946": {
+      "locations": [
+        "Barcelona, La Rotonda, Spain"
+      ],
+      "fetched": "2027-01-01"
+    },
+    "https://accenture.wd103.myworkdayjobs.com/en-US/avanadecareers/job/Madrid-Castellana-85/Avanade-Campus--Prcticas-en-Data-Analytics-con-tecnologas-Microsoft---Abril-2027_R00384142": {
       "locations": [],
-      "fetched": "2026-12-28"
+      "fetched": "2027-01-01"
+    },
+    "https://accenture.wd103.myworkdayjobs.com/en-US/avanadecareers/job/Madrid-Castellana-85/Avanade-Campus--Prcticas-en-Software-Engineering-con-Tecnologas-Microsoft-Abril-2027_R00383948": {
+      "locations": [],
+      "fetched": "2027-01-01"
     },
     "https://ag.wd3.myworkdayjobs.com/en-US/airbus/job/Stuttgart-Area/Praktikum--AI-Softwareentwicklung---d-m-w-_JR10460095": {
       "locations": [],
       "fetched": "2026-12-30"
-    },
-    "https://app.dover.io/apply/job/6c4d107f-ddc3-486b-b38d-c14b2026ba5a/": {
-      "locations": [],
-      "fetched": "2026-12-28"
     },
     "https://apply.workable.com/bask-health-1/j/F0E122E877/": {
       "locations": [
@@ -52,6 +64,15 @@
       ],
       "fetched": "2026-12-11"
     },
+    "https://apply.workable.com/lamdax/j/8DEA5E4A89/": {
+      "locations": [
+        "Egypt",
+        "Saudi Arabia",
+        "Cairo, Egypt",
+        "Riyadh, Saudi Arabia"
+      ],
+      "fetched": "2027-01-01"
+    },
     "https://bdo.wd3.myworkdayjobs.com/en-US/bdo/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558": {
       "locations": [
         "Toronto - Bay St, Canada"
@@ -60,7 +81,7 @@
     },
     "https://bitmovin.com/careers/8916523002?gh_jid=8916523002": {
       "locations": [],
-      "fetched": "2026-12-28"
+      "fetched": "2027-01-01"
     },
     "https://criteo.wd3.myworkdayjobs.com/en-US/criteo_career_site/job/Grenoble/Software-Engineer-Intern---Backend-or-Fullstack_r13375": {
       "locations": [
@@ -71,7 +92,7 @@
     },
     "https://criteo.wd3.myworkdayjobs.com/en-US/criteo_career_site/job/Paris/Machine-Learning-Engineer-Intern_r14933": {
       "locations": [],
-      "fetched": "2026-12-28"
+      "fetched": "2027-01-01"
     },
     "https://criteo.wd3.myworkdayjobs.com/en-US/criteo_career_site/job/Paris/Software-Engineer-Intern---Front-End-or-Fullstack_r16311": {
       "locations": [
@@ -79,6 +100,10 @@
         "Grenoble"
       ],
       "fetched": "2026-12-28"
+    },
+    "https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/46307": {
+      "locations": [],
+      "fetched": "2027-01-01"
     },
     "https://eng.wd3.myworkdayjobs.com/en-US/externalcareers/job/Roma--Ple-Agricoltura/Data-Analyst---Reporting-Analyst-Intern_JR105566": {
       "locations": [
@@ -89,11 +114,8 @@
       "fetched": "2026-12-28"
     },
     "https://global-sas.icims.com/jobs/43368/cloud-architecture-intern-%7c-careerstart-internship-program-2027/job": {
-      "locations": [
-        "Marlow, United Kingdom",
-        "London, United Kingdom"
-      ],
-      "fetched": "2026-12-01"
+      "locations": [],
+      "fetched": "2027-01-01"
     },
     "https://job-boards.eu.greenhouse.io/bybit/jobs/5083488101": {
       "locations": [
@@ -267,23 +289,32 @@
       ],
       "fetched": "2026-12-28"
     },
+    "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Vietnam-Ho-Chi-Minh-City/AI-ML-Engineering-Intern--Agentic-Log-Analysis---2027_JR2031746": {
+      "locations": [],
+      "fetched": "2027-01-01"
+    },
+    "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Vietnam-Ho-Chi-Minh-City/Deep-Learning-Algorithms-Engineer-Intern--ACOT---2027_JR2031561": {
+      "locations": [
+        "Vietnam, Ho Chi Minh City, Vietnam"
+      ],
+      "fetched": "2027-01-01"
+    },
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Vietnam-Ho-Chi-Minh-City/Software-Engineer-Intern--AI-Agent-Platform---Summer-2027_JR2031453": {
       "locations": [
         "Vietnam, Ho Chi Minh City, Vietnam"
       ],
       "fetched": "2026-12-13"
     },
+    "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Vietnam-Ho-Chi-Minh-City/Software-Engineering-Intern--Agentic-Log-Analysis---2027_JR2031744": {
+      "locations": [
+        "Vietnam, Ho Chi Minh City",
+        "Vietnam, Hanoi"
+      ],
+      "fetched": "2027-01-01"
+    },
     "https://nxp.wd3.myworkdayjobs.com/en-US/careers/job/Shanghai-Pudong/Software-Intern---Linux-Yocto_R-10066605-1": {
       "locations": [],
-      "fetched": "2026-12-28"
-    },
-    "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Machine-Learning--AI-Intern_R0139940": {
-      "locations": [],
-      "fetched": "2026-12-28"
-    },
-    "https://saputo.wd5.myworkdayjobs.com/en-US/saputo_external_careers/job/Georgetown-ON/Intern--Trade-Promotion-Management-Business-and-Data-Analyst_JR68377-1": {
-      "locations": [],
-      "fetched": "2026-12-31"
+      "fetched": "2027-01-01"
     },
     "https://weir.wd3.myworkdayjobs.com/en-US/weir_external_careers/job/Ottawa/AI-Data-Analyst---Engineering-Student-COOP---Stagiaire-coop-en-gnie---Analyste-de-donnes-en-intelligence-artificielle--IA----NETE_R0041430": {
       "locations": [
@@ -301,7 +332,7 @@
     },
     "https://www.jumptrading.com/hr/job?gh_jid=8027860": {
       "locations": [],
-      "fetched": "2026-12-28"
+      "fetched": "2027-01-01"
     },
     "https://www.metacareers.com/jobs/1122232790428355": {
       "locations": [
@@ -322,7 +353,7 @@
         "Zurich, Switzerland",
         "London, United Kingdom"
       ],
-      "fetched": "2026-12-01"
+      "fetched": "2027-01-01"
     }
   }
 }

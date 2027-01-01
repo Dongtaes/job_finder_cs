@@ -2,15 +2,23 @@
   "locations": {
     "https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/Xinhui-Guangdong-China/AI-Application-Engineer_JR00055965": {
       "locations": [],
-      "fetched": "2026-12-28"
+      "fetched": "2027-01-01"
     },
-    "https://accenture.wd103.myworkdayjobs.com/en-US/avanadecareers/job/Bologna/Junior-Developer--Categorie-Protette---L68-99-_R00306070-1": {
+    "https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Kronberg/Junior-Hybrid-Cloud---Agentic-AI-Analyst--all-genders-_R00383004": {
       "locations": [],
-      "fetched": "2026-12-28"
+      "fetched": "2027-01-01"
+    },
+    "https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Montreal-5-Place-Ville-Marie-Corp/Program-Developer--with-Epic-experience-Certification_R00373802-1": {
+      "locations": [],
+      "fetched": "2027-01-01"
+    },
+    "https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Toronto-40-King-St-W-Corp/Salesforce-Data-360-Cloud-MarTech-Consultant_R00375066": {
+      "locations": [],
+      "fetched": "2027-01-01"
     },
     "https://accenture.wd103.myworkdayjobs.com/en-US/avanadecareers/job/Krakow/Junior-Data-Engineer_R00377954": {
       "locations": [],
-      "fetched": "2026-12-28"
+      "fetched": "2027-01-01"
     },
     "https://accenture.wd103.myworkdayjobs.com/en-US/avanadecareers/job/Stockholm/Junior-Data-Engineer-Microsoft-Fabric---Azure_R00362624": {
       "locations": [
@@ -43,7 +51,7 @@
     },
     "https://app.dover.io/apply/job/8f2ff53b-b593-4923-a17c-5807a5e9d5ee/": {
       "locations": [],
-      "fetched": "2026-12-28"
+      "fetched": "2027-01-01"
     },
     "https://app.dover.io/apply/job/e7d57faf-9635-49e3-ac3d-a88e726cb921/": {
       "locations": [],
@@ -215,16 +223,37 @@
       ],
       "fetched": "2026-12-11"
     },
+    "https://ebwg.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/19877": {
+      "locations": [],
+      "fetched": "2027-01-01"
+    },
     "https://edenpeople.wd3.myworkdayjobs.com/en-US/edenred_careers/job/Germany---Kleinostheim/RPG--SQL-Developer-for-Power-i--all-genders-_JR021432": {
-      "locations": [
-        "Germany - Kleinostheim",
-        "Germany - Frankfurt"
-      ],
-      "fetched": "2026-12-01"
+      "locations": [],
+      "fetched": "2027-01-01"
     },
     "https://equiniti.wd3.myworkdayjobs.com/en-US/opportunities/job/Hybrid---Crawley/Senior-Software-Engineer_R16824-1": {
       "locations": [],
-      "fetched": "2026-12-28"
+      "fetched": "2027-01-01"
+    },
+    "https://erstebp.wd502.myworkdayjobs.com/en-US/kariera/job/Warszawa/ekspert--ka--ds-AI-i-rozwiza-biznesowych_Req1522030": {
+      "locations": [
+        "Warszawa",
+        "Wrocław",
+        "Poznań"
+      ],
+      "fetched": "2027-01-01"
+    },
+    "https://erstebp.wd502.myworkdayjobs.com/en-US/kariera/job/Wrocaw/Senior-Risk-Process---AI-Transformation-Lead_Req1519195-1": {
+      "locations": [
+        "Wrocław",
+        "Warszawa",
+        "Poznań"
+      ],
+      "fetched": "2027-01-01"
+    },
+    "https://fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/5325": {
+      "locations": [],
+      "fetched": "2027-01-01"
     },
     "https://fiserv.wd5.myworkdayjobs.com/en-US/ext/job/Sao-Paulo---Paulista-Brazil/AI---Software-Engineering---Advisor--I_R-10409606": {
       "locations": [
@@ -283,6 +312,13 @@
       ],
       "fetched": "2026-12-08"
     },
+    "https://jobs.ashbyhq.com/nord-security/2eaf30a2-66fc-4663-9e82-ca254fe06d4f": {
+      "locations": [
+        "Vilnius, Lithuania",
+        "Kaunas, Lithuania"
+      ],
+      "fetched": "2027-01-01"
+    },
     "https://jobs.lever.co/ion/6f66cbb4-c882-4234-b84e-68baea56e1ea": {
       "locations": [
         "Noida",
@@ -297,7 +333,7 @@
     },
     "https://lifeworks.wd3.myworkdayjobs.com/en-US/external/job/Toronto-Ontario-Canada/System-Analyst_R-22736": {
       "locations": [],
-      "fetched": "2026-12-28"
+      "fetched": "2027-01-01"
     },
     "https://lockheedmartin.eightfold.ai/careers/job/996478573934": {
       "locations": [
@@ -326,7 +362,7 @@
     },
     "https://prometeia.wd3.myworkdayjobs.com/en-US/prometeia_external_career_portal/job/Milano---Brera/Junior-Cloud-Native-Engineer_JR100158-1": {
       "locations": [],
-      "fetched": "2026-12-28"
+      "fetched": "2027-01-01"
     },
     "https://raisingthevillage.breezy.hr/p/2a602b3650ea01-data-engineer": {
       "locations": [
@@ -334,21 +370,17 @@
       ],
       "fetched": "2026-12-19"
     },
-    "https://rbc.wd3.myworkdayjobs.com/en-US/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837-1": {
-      "locations": [],
-      "fetched": "2026-12-31"
-    },
     "https://rbc.wd3.myworkdayjobs.com/en-US/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627-1": {
       "locations": [],
       "fetched": "2026-12-30"
     },
     "https://relx.wd3.myworkdayjobs.com/en-US/lexisnexislegal/job/Cape-Town/Junior-Software-Engineer_R121310": {
       "locations": [],
-      "fetched": "2026-12-28"
+      "fetched": "2027-01-01"
     },
     "https://relx.wd3.myworkdayjobs.com/en-US/relx/job/Cape-Town/Junior-Software-Engineer_R121310-1": {
       "locations": [],
-      "fetched": "2026-12-28"
+      "fetched": "2027-01-01"
     },
     "https://ryan.wd1.myworkdayjobs.com/en-US/experienced-professionals/job/London/Data-Engineer---Data-Platforms---AI_R0021288": {
       "locations": [],
@@ -376,9 +408,20 @@
       "locations": [],
       "fetched": "2026-12-29"
     },
+    "https://takkt.wd3.myworkdayjobs.com/en-US/takkt/job/Stuttgart-Germany/Duales-Studium-zum-Bachelor-of-Science---Data-Science-und-knstliche-Intelligenz--all-genders--2026_JR101027-2": {
+      "locations": [],
+      "fetched": "2027-01-01"
+    },
     "https://taskus.wd1.myworkdayjobs.com/en-US/careers/job/Pasig-NCR-Philippines/IT-Applications-Support--Tier-2-_R_2609_12663": {
       "locations": [],
       "fetched": "2026-12-31"
+    },
+    "https://verisure.wd502.myworkdayjobs.com/en-US/equest/job/Pozuelo-de-Alarcon/Group-AI-Counsel_r2026080621": {
+      "locations": [
+        "Pozuelo de Alarcon",
+        "Malmö"
+      ],
+      "fetched": "2027-01-01"
     },
     "https://www.comeet.com/jobs/outpaceconsulting/FA.00B/financial-data-analyst--job-code--172-/88.E6D": {
       "locations": [],
