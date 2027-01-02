@@ -55,7 +55,7 @@
     },
     "https://app.dover.io/apply/job/e7d57faf-9635-49e3-ac3d-a88e726cb921/": {
       "locations": [],
-      "fetched": "2026-12-29"
+      "fetched": "2027-01-02"
     },
     "https://apply.workable.com/360dialog-gmbh/j/55BE37F8A7/": {
       "locations": [
@@ -194,6 +194,24 @@
       ],
       "fetched": "2026-12-31"
     },
+    "https://apply.workable.com/sihamco/j/01E97AA328/": {
+      "locations": [
+        "Riyadh, Saudi Arabia",
+        "Moka, Mauritius",
+        "Johannesburg, South Africa",
+        "Pune, India",
+        "Mumbai, India",
+        "Jeddah, Saudi Arabia"
+      ],
+      "fetched": "2027-01-02"
+    },
+    "https://apply.workable.com/teltonika/j/EE176784DE/": {
+      "locations": [
+        "Vilnius, Lithuania",
+        "Kaunas, Lithuania"
+      ],
+      "fetched": "2027-01-02"
+    },
     "https://auric.breezy.hr/p/708b34244b92-junior-full-stack-web-developer": {
       "locations": [
         "Indonesia"
@@ -202,15 +220,15 @@
     },
     "https://aviatrix.com/careers/?gh_jid=4759953005": {
       "locations": [],
-      "fetched": "2026-12-29"
+      "fetched": "2027-01-02"
     },
     "https://bdo.wd3.myworkdayjobs.com/en-US/bdo/job/Toronto---Bay-St/Business-Analyst--Data---Analytics--New-Grad----May-2027_JR7560": {
       "locations": [],
-      "fetched": "2026-12-29"
+      "fetched": "2027-01-02"
     },
     "https://careers-personifyhealth.icims.com/jobs/4879/devops-engineer-i/job": {
       "locations": [],
-      "fetched": "2026-12-29"
+      "fetched": "2027-01-02"
     },
     "https://centrica.wd3.myworkdayjobs.com/en-US/centrica/job/Reading/Cloud-Defence-Associate-Engineer_R0092949": {
       "locations": [],
@@ -230,6 +248,10 @@
     "https://edenpeople.wd3.myworkdayjobs.com/en-US/edenred_careers/job/Germany---Kleinostheim/RPG--SQL-Developer-for-Power-i--all-genders-_JR021432": {
       "locations": [],
       "fetched": "2027-01-01"
+    },
+    "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30048779": {
+      "locations": [],
+      "fetched": "2027-01-02"
     },
     "https://equiniti.wd3.myworkdayjobs.com/en-US/opportunities/job/Hybrid---Crawley/Senior-Software-Engineer_R16824-1": {
       "locations": [],
@@ -254,6 +276,10 @@
     "https://fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/5325": {
       "locations": [],
       "fetched": "2027-01-01"
+    },
+    "https://fa-exxd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/2360": {
+      "locations": [],
+      "fetched": "2027-01-02"
     },
     "https://fiserv.wd5.myworkdayjobs.com/en-US/ext/job/Sao-Paulo---Paulista-Brazil/AI---Software-Engineering---Advisor--I_R-10409606": {
       "locations": [
@@ -329,7 +355,7 @@
     },
     "https://jobs.smartrecruiters.com/Playtech/744000162022600-cloud-security-engineer?oga=true": {
       "locations": [],
-      "fetched": "2026-12-29"
+      "fetched": "2027-01-02"
     },
     "https://lifeworks.wd3.myworkdayjobs.com/en-US/external/job/Toronto-Ontario-Canada/System-Analyst_R-22736": {
       "locations": [],
@@ -370,9 +396,15 @@
       ],
       "fetched": "2026-12-19"
     },
-    "https://rbc.wd3.myworkdayjobs.com/en-US/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627-1": {
-      "locations": [],
-      "fetched": "2026-12-30"
+    "https://rbc.wd3.myworkdayjobs.com/en-US/rbcearlytalent1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627-2": {
+      "locations": [
+        "TORONTO, Ontario, Canada",
+        "CALGARY, Alberta, Canada",
+        "MONTRÉAL, Quebec, Canada",
+        "HALIFAX, Nova Scotia, Canada",
+        "745 THURLOW ST:VANCOUVER"
+      ],
+      "fetched": "2027-01-02"
     },
     "https://relx.wd3.myworkdayjobs.com/en-US/lexisnexislegal/job/Cape-Town/Junior-Software-Engineer_R121310": {
       "locations": [],
@@ -384,19 +416,19 @@
     },
     "https://ryan.wd1.myworkdayjobs.com/en-US/experienced-professionals/job/London/Data-Engineer---Data-Platforms---AI_R0021288": {
       "locations": [],
-      "fetched": "2026-12-29"
+      "fetched": "2027-01-02"
     },
     "https://ryan.wd1.myworkdayjobs.com/en-US/ryancareers/job/London/Data-Engineer---Data-Platforms---AI_R0021288-1": {
       "locations": [],
-      "fetched": "2026-12-29"
+      "fetched": "2027-01-02"
     },
     "https://simcorp.wd3.myworkdayjobs.com/en-US/simcorp_jobs/job/Buenos-Aires/Software-Engineer---Risk-Analytics-Quality-Assurance_R-213091-1": {
       "locations": [],
-      "fetched": "2026-12-29"
+      "fetched": "2027-01-02"
     },
     "https://simcorp.wd3.myworkdayjobs.com/en-US/simcorp_jobs/job/Pistoia/Sofia-Developer_R-212998": {
       "locations": [],
-      "fetched": "2026-12-29"
+      "fetched": "2027-01-02"
     },
     "https://spgi.wd5.myworkdayjobs.com/en-US/spgi_careers/job/Mexico-City-MX/Gen-AI-Engineer_332947-1": {
       "locations": [
@@ -406,7 +438,7 @@
     },
     "https://spgi.wd5.myworkdayjobs.com/en-US/spgi_internal/job/Mexico-City-MX/Gen-AI-Engineer_332947": {
       "locations": [],
-      "fetched": "2026-12-29"
+      "fetched": "2027-01-02"
     },
     "https://takkt.wd3.myworkdayjobs.com/en-US/takkt/job/Stuttgart-Germany/Duales-Studium-zum-Bachelor-of-Science---Data-Science-und-knstliche-Intelligenz--all-genders--2026_JR101027-2": {
       "locations": [],
@@ -425,7 +457,7 @@
     },
     "https://www.comeet.com/jobs/outpaceconsulting/FA.00B/financial-data-analyst--job-code--172-/88.E6D": {
       "locations": [],
-      "fetched": "2026-12-29"
+      "fetched": "2027-01-02"
     },
     "https://www.dremio.com/careers/job-postings/?gh_jid=8220105003": {
       "locations": [
